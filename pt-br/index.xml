@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Início on Lis Barreto</title><link>https://lis-barreto.github.io/pt-br/</link><description>Recent content in Início on Lis Barreto</description><generator>Hugo</generator><language>pt-BR</language><atom:link href="https://lis-barreto.github.io/pt-br/index.xml" rel="self" type="application/rss+xml"/><item><title>Automatização do Ciclo de Vida de ML com MLflow, DagsHub e GitHub Actions</title><link>https://lis-barreto.github.io/pt-br/projects/third-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/pt-br/projects/third-project/</guid><description>&lt;p&gt;Este projeto apresenta um fluxo de MLOps ponta a ponta com MLflow, DagsHub, FastAPI, Docker e GitHub Actions para sustentar entrega contínua de modelos.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Início on Lis Barreto</title><link>https://lis-r-barreto.github.io/portfolio/pt-br/</link><description>Recent content in Início on Lis Barreto</description><generator>Hugo</generator><language>pt-BR</language><atom:link href="https://lis-r-barreto.github.io/portfolio/pt-br/index.xml" rel="self" type="application/rss+xml"/><item><title>Automatização do Ciclo de Vida de ML com MLflow, DagsHub e GitHub Actions</title><link>https://lis-r-barreto.github.io/portfolio/pt-br/projects/third-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/pt-br/projects/third-project/</guid><description>&lt;p&gt;Este projeto apresenta um fluxo de MLOps ponta a ponta com MLflow, DagsHub, FastAPI, Docker e GitHub Actions para sustentar entrega contínua de modelos.&lt;/p&gt;
 &lt;h2 id="objetivos"&gt;Objetivos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Rastrear experimentos, métricas e versões de modelo com MLflow&lt;/li&gt;
@@ -10,7 +10,7 @@
 &lt;h2 id="repositório"&gt;Repositório&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/lis-r-barreto/mlops-mlflow-classification-experiment"&gt;mlops-mlflow-classification-experiment&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Cluster Kubernetes com k3s, k3d e Portainer</title><link>https://lis-barreto.github.io/pt-br/projects/second-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/pt-br/projects/second-project/</guid><description>&lt;p&gt;Este projeto demonstra um ambiente Kubernetes local com k3s e k3d, utilizando Portainer para operação visual de recursos e workloads.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Cluster Kubernetes com k3s, k3d e Portainer</title><link>https://lis-r-barreto.github.io/portfolio/pt-br/projects/second-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/pt-br/projects/second-project/</guid><description>&lt;p&gt;Este projeto demonstra um ambiente Kubernetes local com k3s e k3d, utilizando Portainer para operação visual de recursos e workloads.&lt;/p&gt;
 &lt;h2 id="objetivos"&gt;Objetivos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Configurar um cluster Kubernetes local com k3s e k3d&lt;/li&gt;
@@ -27,7 +27,7 @@
 &lt;h2 id="repositório"&gt;Repositório&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/lis-r-barreto/portainer-on-k8s"&gt;portainer-on-k8s&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Otimização de Imagens Docker</title><link>https://lis-barreto.github.io/pt-br/projects/first-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/pt-br/projects/first-project/</guid><description>&lt;p&gt;Este projeto melhora a eficiência de imagens Docker ao reduzir tempo de build e tamanho dos artefatos para workloads de desenvolvimento e produção.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Otimização de Imagens Docker</title><link>https://lis-r-barreto.github.io/portfolio/pt-br/projects/first-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/pt-br/projects/first-project/</guid><description>&lt;p&gt;Este projeto melhora a eficiência de imagens Docker ao reduzir tempo de build e tamanho dos artefatos para workloads de desenvolvimento e produção.&lt;/p&gt;
 &lt;h2 id="objetivos"&gt;Objetivos&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Reduzir o tamanho das imagens Docker&lt;/li&gt;
@@ -55,4 +55,4 @@
 &lt;h2 id="repositório"&gt;Repositório&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/lis-r-barreto/docker-image-optimization"&gt;docker-image-optimization&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Sobre Mim</title><link>https://lis-barreto.github.io/pt-br/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/pt-br/about/</guid><description>&lt;p&gt;Engenheira de Machine Learning com experiência prática em plataformas de dados escaláveis, deploy de modelos em produção, MLOps e DataOps. Meu foco é transformar iniciativas de dados em resultados de negócio confiáveis e mensuráveis.&lt;/p&gt;</description></item></channel></rss>
+&lt;/ul&gt;</description></item><item><title>Sobre Mim</title><link>https://lis-r-barreto.github.io/portfolio/pt-br/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/pt-br/about/</guid><description>&lt;p&gt;Engenheira de Machine Learning com experiência prática em plataformas de dados escaláveis, deploy de modelos em produção, MLOps e DataOps. Meu foco é transformar iniciativas de dados em resultados de negócio confiáveis e mensuráveis.&lt;/p&gt;</description></item></channel></rss>
