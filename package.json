@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "hugo server --bind 0.0.0.0 --baseURL http://localhost:1313/ --appendPort=false",
+    "start": "hugo server --bind 0.0.0.0 --baseURL http://localhost:1313/portfolio/ --appendPort=false",
     "build": "hugo --gc --minify",
     "serve": "hugo server --bind 0.0.0.0 -D"
   },

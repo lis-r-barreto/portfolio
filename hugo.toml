@@ -1,4 +1,4 @@
-baseURL = 'https://lis-barreto.github.io/'
+baseURL = 'https://lis-r-barreto.github.io/portfolio/'
 title = 'Lis Barreto'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
@@ -8,7 +8,7 @@ publishDir = 'build'
 
 [params]
   github = 'https://github.com/lis-r-barreto/portfolio'
-  resume = '/files/Lis_Barreto_ML_Engineer_Resume.pdf'
+  resume = 'files/Lis_Barreto_ML_Engineer_Resume.pdf'
 
 [taxonomies]
   tag = 'tags'
@@ -21,7 +21,7 @@ publishDir = 'build'
     title = 'Lis Barreto'
   [languages.en.params]
     tagline = 'Machine Learning Engineer'
-    resume = '/files/Lis_Barreto_ML_Engineer_Resume.pdf'
+    resume = 'files/Lis_Barreto_ML_Engineer_Resume.pdf'
 
   [languages.pt-br]
     languageName = 'Português'
@@ -30,7 +30,7 @@ publishDir = 'build'
     title = 'Lis Barreto'
   [languages.pt-br.params]
     tagline = 'Engenheira de Machine Learning'
-    resume = '/files/Lis_Barreto_ML_Engineer_Resume_PT_BR.pdf'
+    resume = 'files/Lis_Barreto_ML_Engineer_Resume_PT_BR.pdf'
 
   [languages.en.menu]
     [[languages.en.menu.main]]
