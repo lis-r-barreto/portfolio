@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Projects on Lis Barreto</title><link>https://lis-r-barreto.github.io/portfolio/projects/</link><description>Recent content in Projects on Lis Barreto</description><generator>Hugo</generator><language>en-US</language><atom:link href="https://lis-r-barreto.github.io/portfolio/projects/index.xml" rel="self" type="application/rss+xml"/><item><title>Docker Image Optimization</title><link>https://lis-r-barreto.github.io/portfolio/projects/first-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/projects/first-project/</guid><description>&lt;p&gt;This project improves Docker image efficiency by reducing build time and artifact size for development and production workloads.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Projects on Lis Barreto</title><link>https://lis-barreto.github.io/projects/</link><description>Recent content in Projects on Lis Barreto</description><generator>Hugo</generator><language>en-US</language><atom:link href="https://lis-barreto.github.io/projects/index.xml" rel="self" type="application/rss+xml"/><item><title>Docker Image Optimization</title><link>https://lis-barreto.github.io/projects/first-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/projects/first-project/</guid><description>&lt;p&gt;This project improves Docker image efficiency by reducing build time and artifact size for development and production workloads.&lt;/p&gt;
 &lt;h2 id="objectives"&gt;Objectives&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Reduce Docker image size&lt;/li&gt;
@@ -26,7 +26,7 @@
 &lt;h2 id="repository"&gt;Repository&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/lis-r-barreto/docker-image-optimization"&gt;docker-image-optimization&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Kubernetes Cluster with k3s, k3d, and Portainer</title><link>https://lis-r-barreto.github.io/portfolio/projects/second-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/projects/second-project/</guid><description>&lt;p&gt;This project demonstrates a local Kubernetes environment using k3s and k3d, with Portainer for visual operations and workload management.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Kubernetes Cluster with k3s, k3d, and Portainer</title><link>https://lis-barreto.github.io/projects/second-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/projects/second-project/</guid><description>&lt;p&gt;This project demonstrates a local Kubernetes environment using k3s and k3d, with Portainer for visual operations and workload management.&lt;/p&gt;
 &lt;h2 id="objectives"&gt;Objectives&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Create a local Kubernetes cluster using k3s and k3d&lt;/li&gt;
@@ -43,7 +43,7 @@
 &lt;h2 id="repository"&gt;Repository&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/lis-r-barreto/portainer-on-k8s"&gt;portainer-on-k8s&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>ML Lifecycle Automation with MLflow, DagsHub, and GitHub Actions</title><link>https://lis-r-barreto.github.io/portfolio/projects/third-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-r-barreto.github.io/portfolio/projects/third-project/</guid><description>&lt;p&gt;This project presents an end-to-end MLOps workflow using MLflow, DagsHub, FastAPI, Docker, and GitHub Actions to support continuous model delivery.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>ML Lifecycle Automation with MLflow, DagsHub, and GitHub Actions</title><link>https://lis-barreto.github.io/projects/third-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lis-barreto.github.io/projects/third-project/</guid><description>&lt;p&gt;This project presents an end-to-end MLOps workflow using MLflow, DagsHub, FastAPI, Docker, and GitHub Actions to support continuous model delivery.&lt;/p&gt;
 &lt;h2 id="objectives"&gt;Objectives&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Track experiments, metrics, and model versions with MLflow&lt;/li&gt;
