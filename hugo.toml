@@ -1,4 +1,4 @@
-baseURL = 'https://lis-r-barreto.github.io/portfolio/'
+baseURL = 'https://lis-barreto.github.io/'
 title = 'Lis Barreto'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
