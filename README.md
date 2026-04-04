@@ -22,8 +22,8 @@ npm run start
 
 Open:
 
-- English: `http://localhost:1313/portfolio/`
-- Portugues: `http://localhost:1313/portfolio/pt-br/`
+- English: `http://localhost:1313/`
+- Portugues: `http://localhost:1313/pt-br/`
 
 ## Build
 
