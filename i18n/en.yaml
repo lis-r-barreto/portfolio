@@ -1,0 +1,66 @@
+- id: footerBuiltWith
+  translation: "Copyright © 2026 Lis Barreto. Built with Hugo and deployed on GitHub Pages."
+- id: avatarAlt
+  translation: "Portrait of Lis Barreto"
+- id: downloadResume
+  translation: "Download My Resume"
+- id: viewProjects
+  translation: "View Projects"
+- id: learnMore
+  translation: "Learn More About Me"
+- id: featureOneTitle
+  translation: "High-Impact Solutions"
+- id: featureOneDesc
+  translation: "Experience building solutions that turn data into business value using advanced Machine Learning and MLOps practices."
+- id: featureTwoTitle
+  translation: "Collaboration and Innovation"
+- id: featureTwoDesc
+  translation: "Collaborative work across multidisciplinary teams, always focused on innovative solutions for complex challenges in data and technology."
+- id: featureThreeTitle
+  translation: "Continuous Learning"
+- id: featureThreeDesc
+  translation: "Committed to continuous learning and the latest technologies and practices to improve projects and accelerate outcomes."
+- id: primaryNavLabel
+  translation: "Primary navigation"
+- id: openGithub
+  translation: "GitHub"
+- id: quickSnapshotTitle
+  translation: "Quick Snapshot"
+- id: quickSnapshotLine1
+  translation: "5+ years building ML solutions for production"
+- id: quickSnapshotLine2
+  translation: "Strong focus on cost optimization and reliability"
+- id: quickSnapshotLine3
+  translation: "Experience across DataOps, MLOps, and DevOps"
+- id: currentFocus
+  translation: "Current Focus"
+- id: focusLine
+  translation: "Scalable ML platforms with measurable business impact"
+- id: featureSectionTitle
+  translation: "What I Bring"
+- id: featureSectionSubtitle
+  translation: "Core capabilities applied in production ML and data platforms."
+- id: featuredWorkTitle
+  translation: "Explore Projects and Talks"
+- id: featuredWorkSubtitle
+  translation: "A curated selection of project work and talks/workshops I have delivered."
+- id: featuredProjectsTitle
+  translation: "Featured Projects"
+- id: talksWorkshopsTitle
+  translation: "Talks & Workshops"
+- id: viewAllProjects
+  translation: "See all"
+- id: viewAllTalks
+  translation: "See all"
+- id: noItemsYet
+  translation: "Content will appear here soon."
+- id: readMore
+  translation: "Read more"
+- id: themeToggleLabel
+  translation: "Toggle theme"
+- id: themeLight
+  translation: "Light mode"
+- id: themeDark
+  translation: "Dark mode"
+- id: languageSwitcherLabel
+  translation: "Language switcher"

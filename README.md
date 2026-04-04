@@ -1,41 +1,47 @@
-# Website
+# Portfolio (Hugo)
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+This portfolio was fully migrated from Docusaurus to [Hugo](https://gohugo.io/) to reduce framework friction and simplify maintenance.
 
-### Installation
+## Stack
 
-```
-$ yarn
-```
+- Hugo (via `hugo-bin` npm package)
+- Multilingual content (`en` and `pt-BR`)
+- Static assets in `static/`
 
-### Local Development
+## Install
 
-```
-$ yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
+```bash
+npm install
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Local development
 
-### Deployment
-
-Using SSH:
-
-```
-$ USE_SSH=true yarn deploy
+```bash
+npm run start
 ```
 
-Not using SSH:
+Open:
 
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
+- English: `http://localhost:1313/portfolio/`
+- Portugues: `http://localhost:1313/portfolio/pt-br/`
+
+## Build
+
+```bash
+npm run build
 ```
 
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Build output is generated in `build/`.
+
+## Content structure
+
+- `content/_index.md` and `content/_index.pt-br.md`: home pages
+- `content/about*.md`: about pages
+- `content/projects/`: project pages
+- `content/blog/`: blog posts
+
+## Layout and styles
+
+- `layouts/`: Hugo templates
+- `i18n/`: translation strings
+- `static/css/main.css`: visual design (purple + off-white)

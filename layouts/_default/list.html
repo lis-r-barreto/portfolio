@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="page-head">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="lead">{{ . }}</div>{{ end }}
+  </div>
+</section>
+
+<section class="listing">
+  <div class="container stack-list">
+    {{ range .Pages.ByDate.Reverse }}
+      <article class="list-card">
+        <h2 class="list-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ with .Date }}<p class="meta">{{ .Format "2006-01-02" }}</p>{{ end }}
+        {{ with .Summary }}<p>{{ . }}</p>{{ end }}
+        <p class="list-cta"><a href="{{ .RelPermalink }}">{{ i18n "readMore" }}</a></p>
+      </article>
+    {{ else }}
+      <p class="empty-state">{{ i18n "noItemsYet" }}</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

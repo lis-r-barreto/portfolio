@@ -1,0 +1,66 @@
+- id: footerBuiltWith
+  translation: "Copyright © 2026 Lis Barreto. Feito com Hugo e publicado no GitHub Pages."
+- id: avatarAlt
+  translation: "Foto de Lis Barreto"
+- id: downloadResume
+  translation: "Baixar Meu Currículo"
+- id: viewProjects
+  translation: "Ver Projetos"
+- id: learnMore
+  translation: "Saiba Mais Sobre Mim"
+- id: featureOneTitle
+  translation: "Soluções de Alto Impacto"
+- id: featureOneDesc
+  translation: "Experiência no desenvolvimento de soluções que transformam dados em valor de negócio usando práticas avançadas de Machine Learning e MLOps."
+- id: featureTwoTitle
+  translation: "Colaboração e Inovação"
+- id: featureTwoDesc
+  translation: "Trabalho colaborativo em equipes multidisciplinares, com foco em soluções inovadoras para desafios complexos em dados e tecnologia."
+- id: featureThreeTitle
+  translation: "Aprendizado Contínuo"
+- id: featureThreeDesc
+  translation: "Comprometida com aprendizado contínuo e com tecnologias recentes para aprimorar projetos e acelerar resultados."
+- id: primaryNavLabel
+  translation: "Navegação principal"
+- id: openGithub
+  translation: "GitHub"
+- id: quickSnapshotTitle
+  translation: "Resumo Rápido"
+- id: quickSnapshotLine1
+  translation: "Mais de 5 anos construindo soluções de ML em produção"
+- id: quickSnapshotLine2
+  translation: "Foco forte em otimização de custo e confiabilidade"
+- id: quickSnapshotLine3
+  translation: "Experiência em DataOps, MLOps e DevOps"
+- id: currentFocus
+  translation: "Foco Atual"
+- id: focusLine
+  translation: "Plataformas de ML escaláveis com impacto mensurável"
+- id: featureSectionTitle
+  translation: "Como Eu Agrego"
+- id: featureSectionSubtitle
+  translation: "Competências centrais aplicadas em plataformas de dados e ML em produção."
+- id: featuredWorkTitle
+  translation: "Projetos e Palestras"
+- id: featuredWorkSubtitle
+  translation: "Uma seleção objetiva de projetos e de palestras/workshops ministrados."
+- id: featuredProjectsTitle
+  translation: "Projetos em Destaque"
+- id: talksWorkshopsTitle
+  translation: "Palestras e Workshops"
+- id: viewAllProjects
+  translation: "Ver todos"
+- id: viewAllTalks
+  translation: "Ver todos"
+- id: noItemsYet
+  translation: "Conteúdo aparecerá aqui em breve."
+- id: readMore
+  translation: "Ler mais"
+- id: themeToggleLabel
+  translation: "Alternar tema"
+- id: themeLight
+  translation: "Modo claro"
+- id: themeDark
+  translation: "Modo escuro"
+- id: languageSwitcherLabel
+  translation: "Seletor de idioma"

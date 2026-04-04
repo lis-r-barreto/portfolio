@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="single-wrap">
+  <article class="container prose">
+    <header>
+      <h1>{{ .Title }}</h1>
+      {{ with .Date }}<p class="meta">{{ .Format "2006-01-02" }}</p>{{ end }}
+    </header>
+    {{ .Content }}
+  </article>
+</section>
+{{ end }}

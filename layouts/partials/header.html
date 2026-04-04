@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="brand" href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+    <nav class="main-nav" aria-label="{{ i18n "primaryNavLabel" }}">
+      {{ range .Site.Menus.main }}
+        <a href="{{ .URL }}" class="nav-link">{{ .Name }}</a>
+      {{ end }}
+    </nav>
+    <div class="header-actions">
+      <button
+        id="theme-toggle"
+        class="theme-toggle"
+        type="button"
+        aria-label="{{ i18n "themeToggleLabel" }}"
+        data-theme-light="{{ i18n "themeLight" }}"
+        data-theme-dark="{{ i18n "themeDark" }}">
+        <span aria-hidden="true">◐</span>
+        <span id="theme-toggle-text">{{ i18n "themeDark" }}</span>
+      </button>
+      <a href="{{ .Site.Params.github }}" class="nav-link nav-link-ghost" target="_blank" rel="noreferrer">{{ i18n "openGithub" }}</a>
+      <a href="{{ .Site.Params.resume | relURL }}" class="btn btn-primary btn-sm" target="_blank" rel="noreferrer">{{ i18n "downloadResume" }}</a>
+    </div>
+    <div class="lang-switcher" aria-label="{{ i18n "languageSwitcherLabel" }}">
+      {{ range .Site.Home.AllTranslations }}
+        <a href="{{ .RelPermalink }}" class="{{ if eq $.Site.Language.Lang .Lang }}active{{ end }}">{{ .Language.LanguageName }}</a>
+      {{ end }}
+    </div>
+  </div>
+</header>

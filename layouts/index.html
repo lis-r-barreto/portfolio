@@ -1,0 +1,109 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="container">
+    <div class="hero-layout hero-content">
+      <div class="hero-grid">
+        <div class="identity">
+          <img src="{{ "img/me.jpg" | relURL }}" alt="{{ i18n "avatarAlt" }}" class="avatar">
+          <div class="identity-copy">
+            <h1>{{ .Site.Title }}</h1>
+            <p class="subtitle">{{ .Site.Params.tagline }}</p>
+          </div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="{{ .Site.Params.resume | relURL }}" target="_blank" rel="noreferrer">{{ i18n "downloadResume" }}</a>
+          <a class="btn btn-ghost" href="{{ "projects" | relLangURL }}">{{ i18n "viewProjects" }}</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="{{ i18n "quickSnapshotTitle" }}">
+        <h2>{{ i18n "quickSnapshotTitle" }}</h2>
+        <ul>
+          <li>{{ i18n "quickSnapshotLine1" }}</li>
+          <li>{{ i18n "quickSnapshotLine2" }}</li>
+          <li>{{ i18n "quickSnapshotLine3" }}</li>
+        </ul>
+        <p class="focus-label">{{ i18n "currentFocus" }}</p>
+        <p class="focus-value">{{ i18n "focusLine" }}</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="container about-card">
+    <h2>{{ .Params.about_title }}</h2>
+    <p>{{ .Params.about_p1 }}</p>
+    <p>{{ .Params.about_p2 }}</p>
+    <a class="btn btn-primary" href="{{ "about" | relLangURL }}">{{ i18n "learnMore" }}</a>
+  </div>
+</section>
+
+<section class="showcase">
+  <div class="container section-head">
+    <h2>{{ i18n "featuredWorkTitle" }}</h2>
+    <p class="section-subtitle">{{ i18n "featuredWorkSubtitle" }}</p>
+  </div>
+  <div class="container showcase-grid">
+    <div class="showcase-column">
+      <div class="showcase-header-row">
+        <h3>{{ i18n "featuredProjectsTitle" }}</h3>
+        <a href="{{ "projects" | relLangURL }}">{{ i18n "viewAllProjects" }}</a>
+      </div>
+      <div class="stack-list compact">
+        {{ $projects := first 3 (where .Site.RegularPages "Section" "projects") }}
+        {{ range $projects }}
+          <article class="list-card">
+            <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+            {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
+          </article>
+        {{ else }}
+          <p class="empty-state">{{ i18n "noItemsYet" }}</p>
+        {{ end }}
+      </div>
+    </div>
+
+    <div class="showcase-column">
+      <div class="showcase-header-row">
+        <h3>{{ i18n "talksWorkshopsTitle" }}</h3>
+        <a href="{{ "talks" | relLangURL }}">{{ i18n "viewAllTalks" }}</a>
+      </div>
+      <div class="stack-list compact">
+        {{ $talks := first 3 ((where .Site.RegularPages "Section" "talks").ByDate.Reverse) }}
+        {{ range $talks }}
+          <article class="list-card">
+            <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+            {{ with .Date }}<p class="meta">{{ .Format "2006-01-02" }}</p>{{ end }}
+            {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
+          </article>
+        {{ else }}
+          <p class="empty-state">{{ i18n "noItemsYet" }}</p>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container section-head">
+    <h2>{{ i18n "featureSectionTitle" }}</h2>
+    <p class="section-subtitle">{{ i18n "featureSectionSubtitle" }}</p>
+  </div>
+  <div class="container grid-three">
+    <article class="feature-card">
+      <img src="{{ "img/growth.png" | relURL }}" alt="{{ i18n "featureOneTitle" }}">
+      <h3>{{ i18n "featureOneTitle" }}</h3>
+      <p>{{ i18n "featureOneDesc" }}</p>
+    </article>
+    <article class="feature-card">
+      <img src="{{ "img/teamwork.png" | relURL }}" alt="{{ i18n "featureTwoTitle" }}">
+      <h3>{{ i18n "featureTwoTitle" }}</h3>
+      <p>{{ i18n "featureTwoDesc" }}</p>
+    </article>
+    <article class="feature-card">
+      <img src="{{ "img/lifelong-learning.png" | relURL }}" alt="{{ i18n "featureThreeTitle" }}">
+      <h3>{{ i18n "featureThreeTitle" }}</h3>
+      <p>{{ i18n "featureThreeDesc" }}</p>
+    </article>
+  </div>
+</section>
+{{ end }}
