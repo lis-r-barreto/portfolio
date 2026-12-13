@@ -1,0 +1,145 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content="#faf7f2" id=theme-color-meta><script>(function(){try{var t,s=localStorage.getItem("theme"),n=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light",e=s||n;document.documentElement.setAttribute("data-theme",e),t=document.getElementById("theme-color-meta"),t&&t.setAttribute("content",e==="dark"?"#120f15":"#faf7f2")}catch{document.documentElement.setAttribute("data-theme","light")}})()</script><title>Financial ML Systems Platform (FTI Architecture & Google Cloud MLOps) | Lis Barreto</title><meta name=description content="Production-oriented, containerized Feature, Training, and Inference (FTI) pipelines for banking credit risk, fraud detection, and churn using Feast, Airflow, LightGBM/ONNX, DVC, and MLflow."><meta property="og:title" content="Financial ML Systems Platform (FTI Architecture & Google Cloud MLOps) | Lis Barreto"><meta property="og:description" content="Production-oriented, containerized Feature, Training, and Inference (FTI) pipelines for banking credit risk, fraud detection, and churn using Feast, Airflow, LightGBM/ONNX, DVC, and MLflow."><meta property="og:type" content="article"><meta property="og:url" content="https://lis-r-barreto.github.io/portfolio/projects/ml-systems-fti-platform/"><meta name=twitter:card content="summary"><meta name=twitter:title content="Financial ML Systems Platform (FTI Architecture & Google Cloud MLOps) | Lis Barreto"><meta name=twitter:description content="Production-oriented, containerized Feature, Training, and Inference (FTI) pipelines for banking credit risk, fraud detection, and churn using Feast, Airflow, LightGBM/ONNX, DVC, and MLflow."><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"><link rel=icon type=image/svg+xml href="/portfolio/img/lb-mark.svg?v=20261212f"><link rel="shortcut icon" type=image/svg+xml href="/portfolio/img/lb-mark.svg?v=20261212f"><link rel=stylesheet href=/portfolio/css/main.css></head><body><a class=skip-link href=#main-content>Skip to main content</a><header class=site-header><div class="container nav-row"><a class=brand href=/portfolio/>Lis Barreto</a><nav class=main-nav aria-label="Primary navigation"><a href=/portfolio/projects/ class="nav-link is-active" aria-current=page>Projects</a>
+<a href=/portfolio/talks/ class=nav-link>Talks & Workshops</a>
+<a href=https://dev.to/lis-r-barreto class=nav-link target=_blank rel=noreferrer>Articles ↗</a>
+<a href=/portfolio/about/ class=nav-link>About</a></nav><div class=header-actions><a href=https://github.com/lis-r-barreto class=header-meta-link target=_blank rel=noreferrer>GitHub ↗</a>
+<a href=https://www.linkedin.com/in/lis-r-barreto class=header-meta-link target=_blank rel=noreferrer>LinkedIn ↗</a>
+<button id=theme-toggle class=theme-toggle type=button aria-label="Toggle theme" aria-pressed=false data-theme-light="Light mode" data-theme-dark="Dark mode">
+<svg class="theme-icon theme-icon--sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+<svg class="theme-icon theme-icon--moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg></button><nav class=lang-switcher aria-label="Language switcher"><a href=/portfolio/projects/ml-systems-fti-platform/ lang=en-US class=active aria-current=true>EN</a>
+<span class=lang-sep aria-hidden=true>/</span>
+<a href=/portfolio/pt-br/projects/ml-systems-fti-platform/ lang=pt-BR>PT</a></nav></div></div></header><main id=main-content tabindex=-1><section class=single-wrap><article class="container prose"><nav class=breadcrumb aria-label=Breadcrumb><a href=/portfolio/projects/ class=back-link>&larr; Projects</a></nav><header><h1>Financial ML Systems Platform (FTI Architecture & Google Cloud MLOps)</h1><p class=article-lead>Production-oriented, containerized Feature, Training, and Inference (FTI) pipelines for banking credit risk, fraud detection, and churn using Feast, Airflow, LightGBM/ONNX, DVC, and MLflow.</p><div class=meta-row><time class=meta datetime=2026-12-12>2026-12-12</time>
+<span class=meta-sep aria-hidden=true>·</span>
+<span class=meta>7 min read</span></div><ul class=tag-list aria-label=Tags><li class=tag-pill>MLOps</li><li class=tag-pill>FTI Pipelines</li><li class=tag-pill>Feast</li><li class=tag-pill>Apache Airflow</li><li class=tag-pill>MLflow</li><li class=tag-pill>LightGBM</li><li class=tag-pill>ONNX</li><li class=tag-pill>DVC</li><li class=tag-pill>Docker</li><li class=tag-pill>Hexagonal Architecture</li></ul></header><details class=toc open><summary>On this page</summary><nav id=TableOfContents><ul><li><a href=#1-end-to-end-system-architecture>1. End-to-End System Architecture</a><ul><li><a href=#architectural-principles-applied>Architectural Principles Applied</a></li></ul></li><li><a href=#2-domain--store-type-matrix>2. Domain & Store-Type Matrix</a></li><li><a href=#3-repository-1-ml-system-feature-pipeline-feature-pipeline>3. Repository 1: <code>ml-system-feature-pipeline</code> (Feature Pipeline)</a><ul><li><a href=#internal-architecture-hexagonal-ports--adapters>Internal Architecture (Hexagonal Ports & Adapters)</a></li><li><a href=#key-engineering-decisions-adr-001>Key Engineering Decisions (<code>ADR-001</code>)</a></li><li><a href=#feature-pipeline-in-action>Feature Pipeline in Action</a></li></ul></li><li><a href=#4-repository-2-ml-system-training-pipeline-training-pipeline>4. Repository 2: <code>ml-system-training-pipeline</code> (Training Pipeline)</a><ul><li><a href=#training-gate-verification--promotion-flow>Training, Gate Verification & Promotion Flow</a></li><li><a href=#key-engineering-decisions-adr-001-1>Key Engineering Decisions (<code>ADR-001</code>)</a></li><li><a href=#training-pipeline-in-action>Training Pipeline in Action</a></li></ul></li><li><a href=#5-upcoming-repository-3-ml-system-inference-pipeline-next-phase>5. Upcoming Repository 3: <code>ml-system-inference-pipeline</code> (Next Phase)</a></li><li><a href=#6-engineering-standards-trade-offs--production-evolution>6. Engineering Standards, Trade-offs & Production Evolution</a><ul><li><a href=#explicit-trade-offs-adr-001>Explicit Trade-offs (<code>ADR-001</code>)</a></li></ul></li><li><a href=#repositories>Repositories</a></li></ul></nav></details><p>A containerized, multi-repository <strong>Financial ML Systems Platform</strong> built to prevent the four most common failure modes in banking ML: <strong>training-serving skew</strong>, <strong>temporal data leakage</strong>, <strong>unverified model promotion</strong>, and <strong>tightly coupled monolithic pipelines</strong>.</p><p>The architecture synthesizes two canonical blueprints:</p><ol><li><strong>Hopsworks FTI Pipelines</strong> (<em><a href=https://www.hopsworks.ai/post/mlops-to-ml-systems-with-fti-pipelines>From MLOps to ML Systems with Feature/Training/Inference Pipelines</a></em>): Strict physical separation into independent <strong>Feature (F)</strong>, <strong>Training (T)</strong>, and <strong>Inference (I)</strong> repositories that communicate exclusively through stateful contracts — the <strong>Feature Store</strong> (Feast) and the <strong>Model Registry</strong> (MLflow 3).</li><li><strong>Google Cloud MLOps Level 1 & 2</strong> (<em><a href=https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning>MLOps: Continuous Delivery and Automation Pipelines in Machine Learning</a></em>): Automated orchestration (<code>Airflow</code> + <code>DVC</code>), reproducible lineage (<code>GIT_SHA</code>, <code>DVC_LOCK_HASH</code>, <code>schema_hash</code>), automated quality/parity/fairness gates, and alias-driven promotion (<code>@challenger</code> → <code>@champion</code>).</li></ol><blockquote><p><strong>Scope & Status:</strong> <code>ml-system-feature-pipeline</code> and <code>ml-system-training-pipeline</code> are implemented, containerized, and verified under strict CI/quality gates. <code>ml-system-inference-pipeline</code> is the next phase to close the end-to-end FTI loop.</p></blockquote><hr><h2 id=1-end-to-end-system-architecture>1. End-to-End System Architecture</h2><p>In traditional monolithic ML codebases, feature engineering, model training, and serving become tightly coupled, causing <strong>training-serving skew</strong>, <strong>temporal data leakage</strong>, and fragile deployments. This platform enforces clean FTI boundaries across separate repositories:</p><pre class=mermaid>flowchart TB
+  subgraph F[&#34;1. Feature Pipeline — ml-system-feature-pipeline&#34;]
+    direction LR
+    SIM[&#34;Data Sources&lt;br/&gt;(Simulator &amp;amp; CSV)&#34;] --&gt; AF[&#34;Airflow DAG Factory&lt;br/&gt;(Batch &amp;amp; 5m Micro-Batch)&#34;] --&gt; VAL[&#34;Causal Aggr. (t - 1)&lt;br/&gt;Pandera + SHA-256&#34;]
+  end
+
+  subgraph FS[&#34;Stateful Contract 1 — Feast Feature Store&#34;]
+    direction LR
+    OFF[(&#34;Offline Store&lt;br/&gt;Parquet&#34;)]
+    ON[(&#34;Online Store&lt;br/&gt;SQLite Low-Latency&#34;)]
+  end
+
+  subgraph T[&#34;2. Training Pipeline — ml-system-training-pipeline&#34;]
+    direction LR
+    READ[&#34;Feast Read-Only&lt;br/&gt;Point-in-Time Snapshot&#34;] --&gt; TRAIN[&#34;TabularPreprocessor&lt;br/&gt;+ LightGBM / ONNX&#34;] --&gt; GATES[&#34;Automated Gates&lt;br/&gt;Quality, Parity, Fairness&#34;]
+  end
+
+  subgraph MR[&#34;Stateful Contract 2 — MLflow 3 Model Registry&#34;]
+    REG[(&#34;LoggedModels, @mlflow.trace &amp;amp; Aliases&lt;br/&gt;@challenger → @champion / @previous&#34;)]
+  end
+
+  subgraph I[&#34;3. Inference Pipeline — ml-system-inference-pipeline (Next Phase)&#34;]
+    direction LR
+    SERVE[&#34;Batch &amp;amp; Real-Time Scoring&lt;br/&gt;(ONNX Runtime)&#34;] --&gt; MON[&#34;Prediction Logging &amp;amp;&lt;br/&gt;Drift Retrain Trigger&#34;]
+  end
+
+  VAL --&gt; OFF
+  VAL --&gt;|&#34;real_time&#34;| ON
+  OFF --&gt;|&#34;feast_data (:ro)&#34;| READ
+  GATES --&gt;|&#34;all gates pass&#34;| REG
+  REG --&gt;|&#34;@champion ONNX&#34;| SERVE
+  ON --&gt;|&#34;low-latency features&#34;| SERVE
+  MON -.-&gt;|&#34;MLOps Level 2 trigger&#34;| AF
+</pre><h3 id=architectural-principles-applied>Architectural Principles Applied</h3><table><thead><tr><th style=text-align:left>Principle</th><th style=text-align:left>Hopsworks FTI / Google MLOps Reference</th><th style=text-align:left>Concrete Implementation in This Platform</th></tr></thead><tbody><tr><td style=text-align:left><strong>FTI Repository Isolation</strong></td><td style=text-align:left>Independent F, T, and I lifecycles</td><td style=text-align:left>Separate Git repositories, Dockerfiles, and <code>pyproject.toml</code> dependency boundaries.</td></tr><tr><td style=text-align:left><strong>Unencoded Feature Storage</strong></td><td style=text-align:left>Store raw/reusable features; encode in T & I</td><td style=text-align:left>Feast stores unencoded features; <code>TabularPreprocessor</code> is fit on the train split and bundled with the model.</td></tr><tr><td style=text-align:left><strong>Zero-Duplication Contracts</strong></td><td style=text-align:left>Shared feature schemas across pipelines</td><td style=text-align:left>Training depends on <code>financial-feature-store</code> for <code>FeatureStore</code> ports, <code>DOMAIN_REGISTRY</code>, and contracts.</td></tr><tr><td style=text-align:left><strong>Point-in-Time / Causal Safety</strong></td><td style=text-align:left>Prevent temporal leakage</td><td style=text-align:left>Rolling card-window aggregations (<code>1d</code>, <code>7d</code>, <code>30d</code>) are strictly causal (<code>t - 1</code>) and validated pre-ingestion.</td></tr><tr><td style=text-align:left><strong>Automated MLOps Gates</strong></td><td style=text-align:left>Google MLOps Level 1/2 CI/CT gates</td><td style=text-align:left>Training promotes to <code>@challenger</code> / <code>@champion</code> only after passing quality, ONNX parity, skew, and fairness gates.</td></tr><tr><td style=text-align:left><strong>Full Lineage & Observability</strong></td><td style=text-align:left>Metadata & artifact tracking</td><td style=text-align:left>Every MLflow run records <code>GIT_SHA</code>, <code>DVC_LOCK_HASH</code>, <code>feature_view_version</code>, <code>feature_schema_hash</code>, and <code>@mlflow.trace</code> spans.</td></tr></tbody></table><hr><h2 id=2-domain--store-type-matrix>2. Domain & Store-Type Matrix</h2><p>Both implemented repositories mirror the exact same four <code>(store_type, domain)</code> combinations, modeled after real-world financial ML workloads:</p><table><thead><tr><th style=text-align:left>Store Type</th><th style=text-align:left>Domain</th><th style=text-align:left>Airflow Schedule</th><th style=text-align:left>Feast Materialization</th><th style=text-align:left>Model Name</th><th style=text-align:left>Target</th><th style=text-align:left>Training Notebook</th></tr></thead><tbody><tr><td style=text-align:left><code>batch</code></td><td style=text-align:left><code>credit</code></td><td style=text-align:left><code>@daily</code></td><td style=text-align:left>Offline Parquet</td><td style=text-align:left><code>credit_risk_batch</code></td><td style=text-align:left><code>default_label</code></td><td style=text-align:left><code>01_batch_credit_training.ipynb</code></td></tr><tr><td style=text-align:left><code>batch</code></td><td style=text-align:left><code>fraud</code></td><td style=text-align:left><code>@daily</code></td><td style=text-align:left>Offline Parquet</td><td style=text-align:left><code>fraud_batch</code></td><td style=text-align:left><code>fraud_label</code></td><td style=text-align:left><code>02_batch_fraud_training.ipynb</code></td></tr><tr><td style=text-align:left><code>batch</code></td><td style=text-align:left><code>churn</code></td><td style=text-align:left><code>@daily</code></td><td style=text-align:left>Offline Parquet</td><td style=text-align:left><code>churn_batch</code></td><td style=text-align:left><code>churn_label</code></td><td style=text-align:left><code>03_batch_churn_training.ipynb</code></td></tr><tr><td style=text-align:left><code>real_time</code></td><td style=text-align:left><code>fraud</code></td><td style=text-align:left><code>*/5 * * * *</code></td><td style=text-align:left>Offline Parquet + SQLite Online</td><td style=text-align:left><code>fraud_online</code></td><td style=text-align:left><code>fraud_label</code></td><td style=text-align:left><code>04_realtime_fraud_training.ipynb</code></td></tr></tbody></table><hr><h2 id=3-repository-1-ml-system-feature-pipeline-feature-pipeline>3. Repository 1: <code>ml-system-feature-pipeline</code> (Feature Pipeline)</h2><p>The <strong>Feature Pipeline</strong> owns data ingestion, causal feature engineering, schema/drift validation, and materialization into <strong>Feast</strong>. It contains zero training or model-serving dependencies.</p><h3 id=internal-architecture-hexagonal-ports--adapters>Internal Architecture (Hexagonal Ports & Adapters)</h3><pre class=mermaid>flowchart TB
+  subgraph Entry[&#34;Orchestration Layer&#34;]
+    direction LR
+    DAG[&#34;Airflow DAG Factory&lt;br/&gt;(dags/feature_ingest.py)&#34;]
+    DVC_F[&#34;DVC Pipeline&lt;br/&gt;(feast_apply → feature_ingest)&#34;]
+  end
+
+  subgraph Core[&#34;Domain &amp;amp; Validation Core&#34;]
+    direction LR
+    REG_F[&#34;Domain Registry&lt;br/&gt;(4 store × domain pairs)&#34;] --&gt; AGG[&#34;Causal Window Aggs&lt;br/&gt;(1d, 7d, 30d at t - 1)&#34;] --&gt; VAL_F[&#34;Pandera + SHA-256&lt;br/&gt;+ Drift Metrics&#34;]
+  end
+
+  PORT([&#34;Hexagonal Port: FeatureStore Protocol&#34;])
+
+  subgraph Adapters[&#34;Storage Adapters&#34;]
+    direction LR
+    FEAST[(&#34;FeastFeatureStore&lt;br/&gt;Parquet Offline + SQLite Online&#34;)]
+    MEM[(&#34;InMemoryFeatureStore&lt;br/&gt;Fast Offline Unit Tests&#34;)]
+  end
+
+  DAG --&gt; REG_F
+  DVC_F --&gt; REG_F
+  VAL_F --&gt; PORT
+  PORT --&gt; FEAST
+  PORT --&gt; MEM
+</pre><h3 id=key-engineering-decisions-adr-001>Key Engineering Decisions (<code>ADR-001</code>)</h3><ul><li><strong>Hexagonal Decoupling:</strong> <code>InMemoryFeatureStore</code> enables fast, deterministic unit tests without Docker or Feast infrastructure, while <code>FeastFeatureStore</code> handles production-like Parquet offline storage and SQLite online materialization.</li><li><strong>Feast Entities & Feature Views:</strong> Defined around <code>customer</code>, <code>credit_card</code>, and <code>loan_application</code> entities, exposing <code>customer_profiles</code>, <code>card_window_aggs</code>, <code>card_window_aggs_by_customer</code>, <code>credit_applications</code>, and <code>credit_applications_by_customer</code>.</li><li><strong>Pre-Ingestion Data Quality & Drift:</strong> Every batch passes <strong>Pandera</strong> schema/invariant checks and deterministic <strong>SHA-256 <code>schema_hash</code></strong> verification before reaching Feast, while emitting <code>standardized_mean_shift</code> and <code>total_variation_distance</code> drift metrics.</li><li><strong>Airflow DAG Factory:</strong> <code>dags/feature_ingest.py</code> dynamically generates one unpaused DAG per <code>(store_type, domain)</code> pair (<code>&lt;store_type>_&lt;domain>_feature_pipeline</code>) backed by PostgreSQL (<code>LocalExecutor</code>) and a shared <code>feast_data</code> Docker volume (<code>uid=50000, gid=0</code>).</li></ul><h3 id=feature-pipeline-in-action>Feature Pipeline in Action</h3><p><img src=/portfolio/img/ml-systems/airflow-dags.png alt="Airflow Domain DAGs">
+<em>Airflow UI showing the four domain-oriented feature pipeline DAGs (<code>batch</code> daily and <code>real_time</code> 5-minute micro-batch).</em></p><p><img src=/portfolio/img/ml-systems/airflow-dag-run.png alt="Airflow Real-Time Fraud Micro-Batch Run">
+<em>Execution graph of the <code>real_time_fraud_feature_pipeline</code> micro-batch DAG.</em></p><p><img src=/portfolio/img/ml-systems/feast-ui.png alt="Feast Feature Store UI">
+<em>Feast UI inspecting registered entities and unencoded feature views.</em></p><hr><h2 id=4-repository-2-ml-system-training-pipeline-training-pipeline>4. Repository 2: <code>ml-system-training-pipeline</code> (Training Pipeline)</h2><p>The <strong>Training Pipeline</strong> consumes unencoded point-in-time feature snapshots from Feast (mounting <code>ml-system-feature-pipeline_feast_data</code> read-only via <code>:ro</code>), trains <strong>LightGBM</strong> models, exports <strong>ONNX</strong> artifacts, enforces automated validation gates, and manages model lifecycle states in <strong>MLflow 3</strong>.</p><h3 id=training-gate-verification--promotion-flow>Training, Gate Verification & Promotion Flow</h3><pre class=mermaid>flowchart TB
+  subgraph Train[&#34;1. Data &amp;amp; Model Training&#34;]
+    direction LR
+    FS_RO[(&#34;FeastFeatureStore (:ro)&lt;br/&gt;Point-in-Time Snapshot&#34;)] --&gt; PREP[&#34;Temporal Split &amp;amp;&lt;br/&gt;TabularPreprocessor&#34;] --&gt; LGBM[&#34;LGBMClassifier&lt;br/&gt;→ ONNX Export&#34;]
+  end
+
+  subgraph Gates[&#34;2. Automated MLOps Validation Gates&#34;]
+    direction LR
+    G1[&#34;Quality Gate&lt;br/&gt;AUC ≥ 0.75 | Recall ≥ 0.65&lt;br/&gt;Brier ≤ 0.25&#34;]
+    G2[&#34;ONNX Parity &amp;amp; Skew&lt;br/&gt;Max Diff ≤ 1e-5&#34;]
+    G3[&#34;Cohort Fairness Gate&lt;br/&gt;Recall ≥ 0.50 | Gap ≤ 0.25&#34;]
+  end
+
+  subgraph Registry[&#34;3. Promotion &amp;amp; MLflow 3 Registry&#34;]
+    direction LR
+    REJECT[&#34;Any Gate Fails&lt;br/&gt;Log Report &amp;amp; Reject&#34;]
+    MLF[&#34;All Pass → Register&lt;br/&gt;LoggedModel + @mlflow.trace&#34;] --&gt; ALIAS[&#34;Promote Alias&lt;br/&gt;@challenger → @champion&#34;]
+  end
+
+  LGBM --&gt; G1
+  LGBM --&gt; G2
+  LGBM --&gt; G3
+  G1 --&gt; MLF
+  G2 --&gt; MLF
+  G3 --&gt; MLF
+  G1 -.-&gt;|&#34;fail&#34;| REJECT
+  G2 -.-&gt;|&#34;fail&#34;| REJECT
+  G3 -.-&gt;|&#34;fail&#34;| REJECT
+</pre><h3 id=key-engineering-decisions-adr-001-1>Key Engineering Decisions (<code>ADR-001</code>)</h3><ul><li><strong>Zero-Duplication Shared Package:</strong> Depends directly on <code>financial-feature-store</code> (<code>../ml-system-feature-pipeline</code>) via <code>uv.sources</code> and Docker Compose <code>additional_contexts: feature_store</code>. Feature contracts and adapters are never copy-pasted.</li><li><strong>Eliminating Training-Serving Skew:</strong> <code>TabularPreprocessor</code> is fit strictly on the temporal training split and persisted alongside the <strong>ONNX</strong> model artifact so future inference applies identical transformations.</li><li><strong>Automated Validation & Fairness Gates (<code>configs/credit_risk.yaml</code>):</strong><ul><li><strong>Predictive Quality:</strong> <code>min_roc_auc: 0.75</code>, <code>min_default_recall: 0.65</code>, <code>max_brier_score: 0.25</code>.</li><li><strong>Runtime Parity:</strong> <code>max_onnx_diff: 1.0e-5</code> between native LightGBM and <code>onnxruntime</code>.</li><li><strong>Cohort Fairness:</strong> Evaluates <code>income_tier</code> and <code>home_ownership</code> slices (<code>min_slice_samples: 5</code>, <code>min_cohort_recall: 0.50</code>, <code>max_cohort_recall_gap: 0.25</code>).</li></ul></li><li><strong>MLflow 3 Observability & JupyterLab:</strong> Every run logs parameters, metrics, boolean gate flags, <code>validation_report.json</code>, native <code>LoggedModel</code>s, and <code>@mlflow.trace</code> step spans. A dedicated Dockerized <strong>JupyterLab</strong> service (<code>make notebook</code>) provides per-domain validation notebooks (<code>01</code>–<code>04</code>).</li></ul><h3 id=training-pipeline-in-action>Training Pipeline in Action</h3><p><img src=/portfolio/img/ml-systems/mlflow-runs.png alt="MLflow Training Runs">
+<em>MLflow UI tracking domain training runs, metrics, and gate outcomes.</em></p><p><img src=/portfolio/img/ml-systems/mlflow-registry.png alt="MLflow Model Registry">
+<em>MLflow Model Registry with versioned models and <code>@champion</code> / <code>@challenger</code> promotion aliases.</em></p><p><img src=/portfolio/img/ml-systems/mlflow-traces.png alt="MLflow Execution Traces">
+<em>MLflow 3 <code>@mlflow.trace</code> spans capturing step-by-step pipeline execution.</em></p><p><img src=/portfolio/img/ml-systems/jupyter-notebook.png alt="JupyterLab Per-Training Notebook">
+<em>Dockerized JupyterLab environment validating trained models and Feast features.</em></p><hr><h2 id=5-upcoming-repository-3-ml-system-inference-pipeline-next-phase>5. Upcoming Repository 3: <code>ml-system-inference-pipeline</code> (Next Phase)</h2><p>To complete the FTI triad and reach <strong>Google Cloud MLOps Level 2</strong> continuous delivery and monitoring, the upcoming <code>ml-system-inference-pipeline</code> repository will:</p><ol><li><strong>Consume <code>@champion</code> ONNX Artifacts</strong> directly from MLflow Model Registry without coupling to training code.</li><li><strong>Fetch Low-Latency Online Features</strong> from Feast&rsquo;s SQLite/Redis Online Store for real-time fraud scoring, and batch snapshots for scheduled credit/churn scoring.</li><li><strong>Close the Feedback Loop</strong> by logging prediction distributions and triggering automated retraining workflows in Airflow/DVC when data or concept drift crosses configured thresholds.</li></ol><hr><h2 id=6-engineering-standards-trade-offs--production-evolution>6. Engineering Standards, Trade-offs & Production Evolution</h2><p>Both repositories enforce production engineering standards:</p><ul><li><strong>Packaging & Runtime:</strong> Python 3.12+, <code>uv</code>, <code>hatchling</code>, <code>Makefile</code>, and <code>Docker Compose</code>.</li><li><strong>Static Analysis & Tiered Tests:</strong> <code>ruff</code>, <code>mypy --strict</code>, <code>pre-commit</code>, and <code>pytest</code> split into <code>tier1_features</code>, <code>tier3_ml_apps</code>, and <code>governance</code> suites.</li><li><strong>Reproducibility & Governance:</strong> <code>DVC</code> (<code>dvc.yaml</code>, <code>params.yaml</code>), Architecture Decision Records (<code>docs/adr/ADR-001-*.md</code>), and automated <strong>GitFlow</strong> enforcement (<code>main</code>, <code>develop</code>, <code>feature/*</code>).</li></ul><h3 id=explicit-trade-offs-adr-001>Explicit Trade-offs (<code>ADR-001</code>)</h3><ul><li><strong>Freshness vs. Operational Complexity:</strong> <code>real_time/fraud</code> runs as a 5-minute Airflow micro-batch (<code>*/5 * * * *</code>) rather than a long-running streaming daemon. For sub-second freshness in production, the <code>real_time</code> ingestion path moves to Kafka + Flink/Spark Streaming writing directly to Feast&rsquo;s online store while <code>batch</code> DAGs stay on Airflow.</li><li><strong>Swappable Storage Adapters:</strong> The local PoC runs Feast with Parquet (offline) and SQLite (online). Because domain logic depends only on the <code>FeatureStore</code> port, migrating to BigQuery/Snowflake/Delta + Redis requires changing only the adapter layer.</li></ul><h2 id=repositories>Repositories</h2><ul><li><strong>Feature Pipeline:</strong> <a href=https://github.com/lis-r-barreto/ml-system-feature-pipeline>ml-system-feature-pipeline</a></li><li><strong>Training Pipeline:</strong> <a href=https://github.com/lis-r-barreto/ml-system-training-pipeline>ml-system-training-pipeline</a></li><li><strong>Inference Pipeline (Upcoming):</strong> <a href=https://github.com/lis-r-barreto/ml-system-inference-pipeline>ml-system-inference-pipeline</a></li></ul></article></section></main><footer class=site-footer><div class="container footer-row"><p>Copyright © 2026 Lis Barreto. Built with Hugo and deployed on GitHub Pages.</p><nav class=footer-links aria-label=Links><a href=https://github.com/lis-r-barreto target=_blank rel=noreferrer>GitHub</a>
+<a href=https://www.linkedin.com/in/lis-r-barreto target=_blank rel=noreferrer>LinkedIn</a>
+<a href=https://dev.to/lis-r-barreto target=_blank rel=noreferrer>Dev.to</a>
+<a href=mailto:lis_barreto@outlook.com>Email</a></nav></div></footer><script>(function(){var e=document.getElementById("theme-toggle"),t=document.getElementById("theme-color-meta");if(!e)return;function n(){return document.documentElement.getAttribute("data-theme")||"light"}function s(n){var s=n==="dark"?e.dataset.themeLight:e.dataset.themeDark;e.setAttribute("aria-label",s),e.setAttribute("title",s),e.setAttribute("aria-pressed",n==="dark"?"true":"false"),t&&t.setAttribute("content",n==="dark"?"#120f15":"#faf7f2")}s(n()),e.addEventListener("click",function(){var t=n(),e=t==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",e);try{localStorage.setItem("theme",e)}catch{}s(e),window.dispatchEvent(new CustomEvent("themechange",{detail:{theme:e}}))})})()</script><script type=module>
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+
+    var nodes = Array.from(document.querySelectorAll('pre.mermaid'));
+    nodes.forEach(function (el) {
+      el.dataset.source = el.textContent;
+    });
+
+    async function renderMermaid(theme) {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: theme === 'dark' ? 'dark' : 'neutral',
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true,
+          nodeSpacing: 36,
+          rankSpacing: 44,
+          padding: 14
+        },
+        themeVariables: {
+          fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
+          fontSize: '14px'
+        }
+      });
+      for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        el.removeAttribute('data-processed');
+        el.textContent = el.dataset.source;
+      }
+      await mermaid.run({ nodes: nodes });
+    }
+
+    renderMermaid(document.documentElement.getAttribute('data-theme') || 'light');
+
+    window.addEventListener('themechange', function (e) {
+      renderMermaid(e.detail.theme);
+    });
+  </script></body></html>
