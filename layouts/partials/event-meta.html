@@ -1,0 +1,19 @@
+{{- if or .Params.format .Params.event .Params.location -}}
+<div class="event-meta">
+  {{- with .Params.format -}}
+    {{- $isInPerson := eq (lower .) "in-person" -}}
+    <span class="format-badge {{ if $isInPerson }}format-in-person{{ else }}format-online{{ end }}">
+      {{- if $isInPerson }}{{ i18n "formatInPerson" }}{{ else }}{{ i18n "formatOnline" }}{{ end -}}
+    </span>
+  {{- end -}}
+  {{- with .Params.event -}}
+    <span class="event-name">{{ . }}</span>
+  {{- end -}}
+  {{- with .Params.location -}}
+    {{- if ne (lower .) "online" -}}
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="event-location">{{ . }}</span>
+    {{- end -}}
+  {{- end -}}
+</div>
+{{- end -}}

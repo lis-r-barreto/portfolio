@@ -96,3 +96,7 @@
   translation: "Technical Writing"
 - id: viewAllArticles
   translation: "All articles on Dev.to ↗"
+- id: formatInPerson
+  translation: "In-person"
+- id: formatOnline
+  translation: "Online"

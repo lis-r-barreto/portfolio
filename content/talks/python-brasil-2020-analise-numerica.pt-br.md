@@ -1,6 +1,9 @@
 ---
-title: "Python Brasil 2020: Análise Numérica com Python"
-description: "Palestra na Python Brasil 2020 sobre técnicas computacionais de análise numérica em Python para resolver problemas científicos da escala quântica à extragaláctica."
+title: "Análise Numérica com Python"
+event: "Python Brasil 2020"
+location: "YouTube"
+format: "online"
+description: "Palestra sobre técnicas computacionais de análise numérica em Python para resolver problemas científicos da escala quântica à extragaláctica."
 date: 2020-11-03
 tags: ["Python Brasil", "Python", "Análise Numérica", "Conferência"]
 ---
@@ -13,6 +16,6 @@ tags: ["Python Brasil", "Python", "Análise Numérica", "Conferência"]
 
 Palestra ministrada na **Python Brasil 2020** (*Análise Numérica com Python: O Poder da Linguagem que Conquistou o Coração de Cientistas e Engenheiros*, Sala PEP 404), explorando como técnicas computacionais de análise numérica em Python resolvem equações complexas da escala quântica à extragaláctica.
 
-## Referência
+## Materiais e Links
 
 - **Registro Oficial na Grade (PyLadies Brasil):** [Mulheres na Python Brasil 2020](https://brasil.pyladies.com/2020/10/30/mulheres-na-python-brasil-2020/)

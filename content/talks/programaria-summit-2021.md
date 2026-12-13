@@ -1,6 +1,9 @@
 ---
-title: "PrograMaria Summit 2021: Starting a Career in Data (XP Inc.)"
-description: "Panel at PrograMaria Summit 2021 sharing early-career experiences in Data Engineering, Data Science, and Analytics through XP Inc.'s XData Journey."
+title: "Starting a Career in Data (XP Inc.)"
+event: "PrograMaria Summit 2021"
+location: "Online"
+format: "online"
+description: "Panel sharing early-career experiences in Data Engineering, Data Science, and Analytics through XP Inc.'s XData Journey."
 date: 2021-09-16
 tags: ["PrograMaria Summit", "Panel", "Career", "Data"]
 ---

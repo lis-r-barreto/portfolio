@@ -1,6 +1,9 @@
 ---
-title: "11º Python Sergipe: Da Física Computacional à Ciência de Dados"
-description: "Palestra no 11º Python Sergipe conectando computação científica em Python com Ciência de Dados e dashboards, além da abertura apresentando o PyLadies Sergipe."
+title: "Da Física Computacional à Ciência de Dados"
+event: "11º Python Sergipe"
+location: "YouTube"
+format: "online"
+description: "Palestra conectando computação científica em Python com Ciência de Dados e dashboards, além da abertura apresentando o PyLadies Sergipe."
 date: 2021-01-22
 tags: ["Python Sergipe", "PyLadies", "Ciência de Dados", "Python"]
 ---

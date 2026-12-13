@@ -9,6 +9,7 @@
       {{ end }}
     {{ end }}
     <header>
+      {{ partial "event-meta.html" . }}
       <h1>{{ .Title }}</h1>
       {{ with .Params.description }}
         <p class="article-lead">{{ . }}</p>

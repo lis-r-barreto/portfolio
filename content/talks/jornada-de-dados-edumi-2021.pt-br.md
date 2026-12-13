@@ -1,5 +1,8 @@
 ---
-title: "Jornada de Dados (Edumi): Painel Estagiários em Tech"
+title: "Painel Estagiários em Tech"
+event: "Jornada de Dados — Edumi"
+location: "Online"
+format: "online"
 description: "Painel sobre entrada na área de dados e tecnologia a partir de formações multidisciplinares ao lado de convidados do Google, iFood e XP Inc."
 date: 2021-07-04
 tags: ["Painel", "Carreira", "Dados", "Edumi"]

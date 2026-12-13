@@ -1,6 +1,9 @@
 ---
-title: "11th Python Sergipe: From Computational Physics to Data Science"
-description: "Talk at 11º Python Sergipe bridging scientific computing and Data Science in Python, plus co-hosting the opening session for PyLadies Sergipe."
+title: "From Computational Physics to Data Science"
+event: "11th Python Sergipe"
+location: "YouTube"
+format: "online"
+description: "Talk bridging scientific computing and Data Science in Python, plus co-hosting the opening session for PyLadies Sergipe."
 date: 2021-01-22
 tags: ["Python Sergipe", "PyLadies", "Data Science", "Python"]
 ---

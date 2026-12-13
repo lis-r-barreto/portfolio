@@ -1,5 +1,8 @@
 ---
-title: "Python Brasil 2020: Numerical Analysis with Python"
+title: "Numerical Analysis with Python"
+event: "Python Brasil 2020"
+location: "YouTube"
+format: "online"
 description: "Conference talk on solving complex scientific and mathematical equations with numerical analysis techniques in Python, from quantum to extragalactic scales."
 date: 2020-11-03
 tags: ["Python Brasil", "Python", "Numerical Analysis", "Conference"]
@@ -13,6 +16,6 @@ tags: ["Python Brasil", "Python", "Numerical Analysis", "Conference"]
 
 Talk delivered at **Python Brasil 2020** (*Análise Numérica com Python: O Poder da Linguagem que Conquistou o Coração de Cientistas e Engenheiros*, Room PEP 404), exploring how numerical methods in Python solve complex scientific and engineering equations across scales — from quantum to extragalactic systems.
 
-## Reference
+## Materials & Links
 
 - **Official Schedule Entry (PyLadies Brasil):** [Mulheres na Python Brasil 2020](https://brasil.pyladies.com/2020/10/30/mulheres-na-python-brasil-2020/)

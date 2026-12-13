@@ -109,6 +109,7 @@
             <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
           </div>
           <div class="index-main">
+            {{ partial "event-meta.html" . }}
             <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
           </div>

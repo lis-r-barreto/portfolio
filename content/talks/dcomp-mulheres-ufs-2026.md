@@ -1,6 +1,9 @@
 ---
-title: "Dcomp Mulheres (UFS): Demystifying Tech — MLOps & LLMOps Careers"
-description: "In-person talk at the Federal University of Sergipe (CCET Auditorium) hosted by Dcomp Mulheres on career paths, market roles, and growth in MLOps and LLMOps."
+title: "Demystifying Tech: MLOps & LLMOps Careers"
+event: "Dcomp Mulheres (UFS)"
+location: "São Cristóvão, SE"
+format: "in-person"
+description: "Talk at the Federal University of Sergipe (CCET Mini Auditorium) on career paths, market roles, and growth in MLOps and LLMOps."
 date: 2026-05-25
 tags: ["UFS", "Dcomp Mulheres", "MLOps", "LLMOps"]
 ---

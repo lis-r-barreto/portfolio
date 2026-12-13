@@ -1,6 +1,9 @@
 ---
-title: "PrograMaria Summit 2021: Primeiros Passos em Dados (XP Inc.)"
-description: "Bate-papo no PrograMaria Summit 2021 sobre início de carreira em Engenharia de Dados, Ciência de Dados e Analytics no programa XData Journey da XP Inc."
+title: "Primeiros Passos em Dados (XP Inc.)"
+event: "PrograMaria Summit 2021"
+location: "Online"
+format: "online"
+description: "Bate-papo sobre início de carreira em Engenharia de Dados, Ciência de Dados e Analytics no programa XData Journey da XP Inc."
 date: 2021-09-16
 tags: ["PrograMaria Summit", "Painel", "Carreira", "Dados"]
 ---

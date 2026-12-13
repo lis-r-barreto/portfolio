@@ -792,6 +792,54 @@ pre {
   color: var(--border-strong);
 }
 
+.event-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--text-soft);
+}
+
+.prose header .event-meta {
+  margin-bottom: 0.65rem;
+  font-size: 0.76rem;
+}
+
+.format-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.format-in-person {
+  color: var(--accent);
+  border-color: var(--border-strong);
+}
+
+.format-online {
+  color: var(--accent-secondary);
+}
+
+.event-name {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.event-location {
+  color: var(--text-soft);
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;

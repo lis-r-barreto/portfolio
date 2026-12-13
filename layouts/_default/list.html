@@ -20,6 +20,7 @@
               {{ end }}
             </div>
             <div class="index-main">
+              {{ partial "event-meta.html" . }}
               <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
               {{ with .Params.description }}
                 <p>{{ . }}</p>

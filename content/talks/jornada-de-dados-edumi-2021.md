@@ -1,5 +1,8 @@
 ---
-title: "Jornada de Dados (Edumi): Interns in Tech Panel"
+title: "Interns in Tech Panel"
+event: "Jornada de Dados — Edumi"
+location: "Online"
+format: "online"
 description: "Panel on entering data and technology from multidisciplinary backgrounds alongside speakers from Google, iFood, and XP Inc."
 date: 2021-07-04
 tags: ["Panel", "Career", "Data", "Edumi"]
