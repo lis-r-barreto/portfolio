@@ -46,10 +46,12 @@ My path started in **Computational Physics** at the Federal University of Sergip
 
 ## Community & Recognition
 
-- **AWS User Group Leader** — Organizing technical talks and cloud architecture discussions.
+- **Co-founder, IA Delas (Itaú Unibanco)** — Internal Women in Data & AI community with **800+ members**, technical workshops, mentorship, and AWS AI certification tracks.
+- **AWS User Group SE Leader** — Organizing technical talks and cloud architecture discussions.
 - **Co-founder, PyLadies Sergipe** — Expanding technical mentorship and Python community access.
-- **"50 to Follow" Recognition** — Data & BI Category.
-- **Outstanding Emerging Collaborator**.
+- **Coordinator, Python Nordeste 2022** — Coordinated one of Brazil's largest regional Python conferences.
+- **"50 to Follow" Recognition** — Data & BI Category (Gama Academy, 2023).
+- **Outstanding Emerging Collaborator** — XData Award (2021).
 
 ## Contact
 

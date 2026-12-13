@@ -1,11 +1,20 @@
 ---
-title: "Workshop: Física com Python (PyLadies São Paulo)"
-description: "Oficina prática conectando mecânica clássica e computação científica com Python, NumPy, Pandas e Matplotlib."
-date: 2020-11-01
+title: "Oficina: Física com Python — A Mecânica em uma Casca de Noz (PyLadies SP)"
+description: "Oficina prática de 3 horas (vagas esgotadas) pelo PyLadies São Paulo conectando Física Básica e Cinemática com Python, NumPy, Pandas e Matplotlib no Google Colab."
+date: 2020-12-05
 tags: ["Workshop", "PyLadies", "Python", "GitHub"]
-external_url: "https://github.com/PyLadiesSP/workshop-pyladies-sp-fisica-com-python"
 ---
 
-Oficina prática para o **PyLadies São Paulo** conectando Física Básica / Mecânica Clássica com Python científico (`NumPy`, `Pandas`, `Matplotlib`) em notebooks interativos no Google Colab.
+![Capa dos Slides da Oficina](/portfolio/img/talks/fisica-com-python-cover.png)
+*Slide de abertura da oficina no PyLadies São Paulo.*
 
-- **Repositório do Workshop:** [PyLadiesSP/workshop-pyladies-sp-fisica-com-python](https://github.com/PyLadiesSP/workshop-pyladies-sp-fisica-com-python)
+![Física com Python — Banner da Oficina PyLadies São Paulo](/portfolio/img/talks/fisica-com-python-banner.jpg)
+*Oficina online com vagas esgotadas promovida pelo PyLadies São Paulo (05/12/2020, 15h–18h).*
+
+A convite do **PyLadies São Paulo**, ministrei a oficina **"Física com Python: A Mecânica em uma Casca de Noz"** — 3 horas de prática voltadas a meninas e mulheres (cis e trans) dando os primeiros passos em Python por meio da Física Básica, plotando gráficos e resolvendo problemas de Cinemática no Google Colab com `NumPy`, `Pandas` e `Matplotlib`.
+
+![Descrição da Oficina](/portfolio/img/talks/fisica-com-python-card.jpg)
+
+## Materiais
+
+- **Repositório da Oficina:** [PyLadiesSP/workshop-pyladies-sp-fisica-com-python](https://github.com/PyLadiesSP/workshop-pyladies-sp-fisica-com-python)

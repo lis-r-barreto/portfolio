@@ -54,7 +54,7 @@
           <div class="card-footer">
             {{ with .Params.tags }}
               <div class="card-tags">
-                {{ range first 3 . }}<span>#{{ . | urlize }}</span>{{ end }}
+                {{ range first 3 . }}<span>#{{ replace (lower .) " " "-" }}</span>{{ end }}
               </div>
             {{ else }}
               <a href="{{ .RelPermalink }}" class="card-read-link">{{ i18n "readMore" }} &rarr;</a>
@@ -104,19 +104,17 @@
     </div>
     <div class="index-ledger">
       {{ range $talks }}
-        {{ $href := .Params.external_url | default .RelPermalink }}
-        {{ $isExt := isset .Params "external_url" }}
         <article class="index-row">
           <div class="index-date">
             <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
           </div>
           <div class="index-main">
-            <h3><a href="{{ $href }}"{{ if $isExt }} target="_blank" rel="noreferrer"{{ end }}>{{ .Title }}{{ if $isExt }} ↗{{ end }}</a></h3>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
           </div>
           <div class="index-tags">
             {{ with .Params.tags }}
-              {{ range first 3 . }}<span>#{{ . | urlize }}</span>{{ end }}
+              {{ range first 3 . }}<span>#{{ replace (lower .) " " "-" }}</span>{{ end }}
             {{ end }}
           </div>
         </article>

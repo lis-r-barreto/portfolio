@@ -46,10 +46,12 @@ Minha trajetória começou na **Física Computacional** na Universidade Federal 
 
 ## Comunidade e Reconhecimentos
 
-- **AWS User Group Leader** — Organização de encontros técnicos e discussões de arquitetura em nuvem.
-- **Cofundadora do PyLadies Sergipe** — Fomento à mentoria técnica e diversidade na comunidade Python.
-- **Reconhecimento "50 to Follow"** — Categoria Data & BI.
-- **Outstanding Emerging Collaborator**.
+- **Cofundadora, IA Delas (Itaú Unibanco)** — Comunidade interna de Mulheres em Dados e IA com **800+ integrantes**, workshops práticos, mentoria e frente de certificação AWS AI.
+- **Líder, AWS User Group SE** — Organização de encontros técnicos e discussões de arquitetura em nuvem.
+- **Cofundadora, PyLadies Sergipe** — Fomento à mentoria técnica e diversidade na comunidade Python.
+- **Coordenadora, Python Nordeste 2022** — Coordenação de uma das maiores conferências regionais de Python do Brasil.
+- **Reconhecimento "50 to Follow"** — Categoria Data & BI (Gama Academy, 2023).
+- **Outstanding Emerging Collaborator** — XData Award (2021).
 
 ## Contato
 

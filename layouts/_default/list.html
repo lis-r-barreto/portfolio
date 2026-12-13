@@ -11,8 +11,6 @@
     {{ if gt (len .Pages) 0 }}
       <div class="index-ledger">
         {{ range .Pages.ByDate.Reverse }}
-          {{ $href := .Params.external_url | default .RelPermalink }}
-          {{ $isExt := isset .Params "external_url" }}
           <article class="index-row">
             <div class="index-date">
               {{ if not .Date.IsZero }}
@@ -22,7 +20,7 @@
               {{ end }}
             </div>
             <div class="index-main">
-              <h2><a href="{{ $href }}"{{ if $isExt }} target="_blank" rel="noreferrer"{{ end }}>{{ .Title }}{{ if $isExt }} ↗{{ end }}</a></h2>
+              <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
               {{ with .Params.description }}
                 <p>{{ . }}</p>
               {{ else }}
@@ -31,7 +29,7 @@
             </div>
             <div class="index-tags">
               {{ with .Params.tags }}
-                {{ range first 4 . }}<span>#{{ . | urlize }}</span>{{ end }}
+                {{ range first 4 . }}<span>#{{ replace (lower .) " " "-" }}</span>{{ end }}
               {{ end }}
             </div>
           </article>
