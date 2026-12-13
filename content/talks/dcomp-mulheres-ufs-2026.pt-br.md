@@ -11,3 +11,6 @@ tags: ["UFS", "Dcomp Mulheres", "MLOps", "LLMOps"]
 Palestra presencial no **Desmitificando Tech**, promovido pelo **Dcomp Mulheres** no Mini auditório do CCET da **Universidade Federal de Sergipe (UFS)**, com foco em construção de carreira e trajetória profissional em **MLOps** e **LLMOps**.
 
 O encontro mapeou os principais papéis do mercado de dados e IA, responsabilidades de cada função, faixas salariais, modalidades de trabalho e caminhos práticos para ingressar em Engenharia de ML e IA.
+
+![Com a comunidade Dcomp Mulheres na UFS](/portfolio/img/talks/dcomp-mulheres-ufs-2026-group.jpg)
+*Com o grupo Dcomp Mulheres na UFS após a palestra.*

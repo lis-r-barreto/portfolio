@@ -11,3 +11,6 @@ tags: ["UFS", "Dcomp Mulheres", "MLOps", "LLMOps"]
 Invited by **Dcomp Mulheres** at the **Federal University of Sergipe (UFS)** (CCET Mini Auditorium) to speak at **Desmitificando Tech** on building a career in Data, AI, **MLOps**, and **LLMOps**.
 
 The session broke down real-world market roles, responsibilities, compensation bands, work models, and practical pathways for university students entering ML and AI Engineering.
+
+![With Dcomp Mulheres at the Federal University of Sergipe](/portfolio/img/talks/dcomp-mulheres-ufs-2026-group.jpg)
+*With the Dcomp Mulheres community at UFS after the talk.*
