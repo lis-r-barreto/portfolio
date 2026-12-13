@@ -102,7 +102,7 @@ main:focus-visible {
 .container {
   width: min(64rem, 100%);
   margin: 0 auto;
-  padding-inline: clamp(1rem, 4vw, 1.75rem);
+  padding-inline: clamp(1.25rem, 5vw, 1.75rem);
 }
 
 main {
@@ -495,7 +495,7 @@ pre {
 
 .featured-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.15rem;
 }
 
@@ -882,7 +882,14 @@ pre {
 .prose {
   max-width: 74ch;
   margin: 0 auto;
-  padding: 0 0 2rem;
+  padding-top: 0;
+  padding-bottom: 2rem;
+  overflow-wrap: break-word;
+}
+
+.prose a,
+.prose code {
+  overflow-wrap: break-word;
 }
 
 .prose header {
@@ -980,6 +987,7 @@ pre {
 }
 
 .prose pre {
+  max-width: 100%;
   overflow-x: auto;
   background: var(--code-bg);
   color: var(--code-text);
@@ -1030,12 +1038,14 @@ pre {
 
 .prose table {
   width: 100%;
+  max-width: 100%;
   border-collapse: collapse;
   margin: 1.35rem 0;
   font-size: 0.88rem;
   font-variant-numeric: tabular-nums;
   display: block;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .prose th,
@@ -1087,7 +1097,8 @@ pre {
 
 .footer-links {
   display: flex;
-  gap: 1.1rem;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.1rem;
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-size: 0.76rem;
 }
@@ -1122,7 +1133,7 @@ pre {
 @media (max-width: 680px) {
   .nav-row {
     gap: 0.35rem 0.75rem;
-    padding: 0.55rem 0;
+    padding-block: 0.55rem;
   }
 
   .brand {
@@ -1141,13 +1152,17 @@ pre {
   .main-nav {
     order: 3;
     flex-basis: 100%;
-    gap: 1rem;
+    gap: 0.1rem 0.95rem;
     border-top: 1px solid var(--border-subtle);
     padding-top: 0.25rem;
   }
 
   .nav-link {
     padding: 0.45rem 0;
+  }
+
+  .hero {
+    padding: 1.5rem 0 1.35rem;
   }
 
   .hero-top {
@@ -1161,6 +1176,12 @@ pre {
     justify-self: start;
   }
 
+  .hero-strip {
+    gap: 1rem;
+    margin-top: 1.4rem;
+    padding-top: 1rem;
+  }
+
   .hero-strip,
   .featured-grid,
   .grid-three,
@@ -1168,11 +1189,62 @@ pre {
     grid-template-columns: 1fr;
   }
 
+  .editorial-section {
+    padding: 2rem 0 0;
+  }
+
+  .page-head {
+    padding: 1.75rem 0 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .single-wrap {
+    padding-top: 1.25rem;
+  }
+
+  .featured-card {
+    min-height: auto;
+    padding: 1rem;
+  }
+
+  .feature-card {
+    padding: 1rem;
+  }
+
+  .index-row {
+    gap: 0.45rem;
+    padding: 0.95rem 1rem;
+  }
+
+  .index-date {
+    padding-top: 0;
+  }
+
   .index-tags {
     grid-column: auto;
   }
 
-  .cta-row .btn {
+  .prose h2 {
+    font-size: 1.38rem;
+    margin-top: 1.9rem;
+  }
+
+  .prose pre {
+    padding: 0.85rem 0.9rem;
+    font-size: 0.82rem;
+  }
+
+  .prose blockquote {
+    padding: 0.5rem 0.9rem;
+  }
+
+  .toc {
+    padding: 0.8rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .cta-row .btn,
+  .cta-row .hero-text-link {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
