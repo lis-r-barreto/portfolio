@@ -8,6 +8,10 @@ publishDir = 'build'
 
 [params]
   github = 'https://github.com/lis-r-barreto/portfolio'
+  githubProfile = 'https://github.com/lis-r-barreto'
+  linkedin = 'https://www.linkedin.com/in/lis-r-barreto/'
+  devto = 'https://dev.to/lis-r-barreto'
+  ogImage = 'img/me.jpg'
   resume = 'files/Lis_Barreto_ML_Engineer_Resume.pdf'
 
 [taxonomies]
@@ -21,6 +25,9 @@ publishDir = 'build'
     title = 'Lis Barreto'
   [languages.en.params]
     tagline = 'AI & Machine Learning Engineer · AgentOps & MLOps'
+    seoTitle = 'Lis Barreto — AI & Machine Learning Engineer | AgentOps & MLOps'
+    jobTitle = 'AI & Machine Learning Engineer'
+    ogLocale = 'en_US'
     resume = 'files/Lis_Barreto_ML_Engineer_Resume.pdf'
 
   [languages.pt-br]
@@ -30,6 +37,9 @@ publishDir = 'build'
     title = 'Lis Barreto'
   [languages.pt-br.params]
     tagline = 'Engenheira de IA & Machine Learning · AgentOps & MLOps'
+    seoTitle = 'Lis Barreto — Engenheira de IA & Machine Learning | AgentOps & MLOps'
+    jobTitle = 'Engenheira de IA e Machine Learning'
+    ogLocale = 'pt_BR'
     resume = 'files/Lis_Barreto_ML_Engineer_Resume_PT_BR.pdf'
 
   [languages.en.menu]

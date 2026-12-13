@@ -1,7 +1,7 @@
 - id: footerBuiltWith
   translation: "Copyright © 2026 Lis Barreto. Feito com Hugo e publicado no GitHub Pages."
 - id: avatarAlt
-  translation: "Foto de Lis Barreto"
+  translation: "Lis Barreto, Engenheira de IA e Machine Learning"
 - id: downloadResume
   translation: "Currículo (PDF)"
 - id: viewProjects
@@ -49,9 +49,9 @@
 - id: talksWorkshopsTitle
   translation: "Palestras e Workshops"
 - id: viewAllProjects
-  translation: "Ver todos"
+  translation: "Ver todos os projetos"
 - id: viewAllTalks
-  translation: "Ver todos"
+  translation: "Ver todas as palestras"
 - id: noItemsYet
   translation: "Conteúdo aparecerá aqui em breve."
 - id: readMore

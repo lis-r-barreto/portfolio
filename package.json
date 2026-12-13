@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "start": "hugo server --bind 0.0.0.0 --baseURL http://localhost:1313/portfolio/ --appendPort=false",
-    "build": "hugo --gc --minify",
+    "build": "hugo --gc --minify --cleanDestinationDir",
     "serve": "hugo server --bind 0.0.0.0 -D"
   },
   "dependencies": {},
