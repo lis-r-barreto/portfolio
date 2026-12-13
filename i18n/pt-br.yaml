@@ -3,43 +3,43 @@
 - id: avatarAlt
   translation: "Foto de Lis Barreto"
 - id: downloadResume
-  translation: "Baixar Meu Currículo"
+  translation: "Currículo (PDF)"
 - id: viewProjects
-  translation: "Ver Projetos"
+  translation: "Projetos"
 - id: learnMore
-  translation: "Saiba Mais Sobre Mim"
+  translation: "Trajetória & Experiência"
 - id: featureOneTitle
-  translation: "Soluções de Alto Impacto"
+  translation: "AI Platforms & AgentOps"
 - id: featureOneDesc
-  translation: "Experiência no desenvolvimento de soluções que transformam dados em valor de negócio usando práticas avançadas de Machine Learning e MLOps."
+  translation: "Fluxos multi-agente em LangGraph com tracing no Langfuse, telemetria de tokens, guardrails e suítes offline de avaliação que validam cada release."
 - id: featureTwoTitle
-  translation: "Colaboração e Inovação"
+  translation: "MLOps & Feature Stores"
 - id: featureTwoDesc
-  translation: "Trabalho colaborativo em equipes multidisciplinares, com foco em soluções inovadoras para desafios complexos em dados e tecnologia."
+  translation: "Pipelines FTI desacoplados, APIs online de prevenção à fraude com 600 TPS e reengenharia de Feature Store que reduziu execução de 1h30 para 5min."
 - id: featureThreeTitle
-  translation: "Aprendizado Contínuo"
+  translation: "Dados em Escala & FinOps"
 - id: featureThreeDesc
-  translation: "Comprometida com aprendizado contínuo e com tecnologias recentes para aprimorar projetos e acelerar resultados."
+  translation: "Pipelines em AWS EMR e Spark processando 150M+ registros/dia com 60% menos custo de nuvem, além de Data Mesh, Kubernetes e Terraform."
 - id: primaryNavLabel
   translation: "Navegação principal"
 - id: openGithub
   translation: "GitHub"
 - id: quickSnapshotTitle
-  translation: "Resumo Rápido"
+  translation: "Trajetória"
 - id: quickSnapshotLine1
-  translation: "Mais de 5 anos construindo soluções de ML em produção"
+  translation: "5+ anos entregando sistemas de IA e ML no setor financeiro (Itaú Unibanco, XP Inc.)"
 - id: quickSnapshotLine2
-  translation: "Foco forte em otimização de custo e confiabilidade"
+  translation: "APIs de fraude com 600 TPS, 150M registros/dia e 60% de economia em FinOps"
 - id: quickSnapshotLine3
-  translation: "Experiência em DataOps, MLOps e DevOps"
+  translation: "LangGraph, Langfuse, LLM Evals, Feature Stores e MLOps FTI"
 - id: currentFocus
-  translation: "Foco Atual"
+  translation: "Comunidade"
 - id: focusLine
-  translation: "Plataformas de ML escaláveis com impacto mensurável"
+  translation: "AWS User Group Leader · Cofundadora do PyLadies Sergipe"
 - id: featureSectionTitle
-  translation: "Como Eu Agrego"
+  translation: "Escopo de Engenharia"
 - id: featureSectionSubtitle
-  translation: "Competências centrais aplicadas em plataformas de dados e ML em produção."
+  translation: "Sistemas em produção desenhados para confiabilidade, observabilidade e disciplina de custos."
 - id: featuredWorkTitle
   translation: "Projetos e Palestras"
 - id: featuredWorkSubtitle
@@ -64,3 +64,35 @@
   translation: "Modo escuro"
 - id: languageSwitcherLabel
   translation: "Seletor de idioma"
+- id: skipToContent
+  translation: "Ir para o conteúdo principal"
+- id: tableOfContents
+  translation: "Nesta página"
+- id: readingTime
+  translation: "min de leitura"
+- id: backToProjects
+  translation: "Voltar para Projetos"
+- id: backToSection
+  translation: "Voltar"
+- id: metricOneLabel
+  translation: "01 / ML Online"
+- id: metricOneValue
+  translation: "600 TPS"
+- id: metricOneDesc
+  translation: "em API de prevenção à fraude"
+- id: metricTwoLabel
+  translation: "02 / Escala & FinOps"
+- id: metricTwoValue
+  translation: "-60% custo"
+- id: metricTwoDesc
+  translation: "com 150M registros/dia (AWS EMR)"
+- id: metricThreeLabel
+  translation: "03 / Feature Store"
+- id: metricThreeValue
+  translation: "1h30 → 5min"
+- id: metricThreeDesc
+  translation: "no tempo de pipeline"
+- id: articlesSectionTitle
+  translation: "Artigos Técnicos"
+- id: viewAllArticles
+  translation: "Todos os artigos no Dev.to ↗"

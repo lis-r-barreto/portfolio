@@ -20,7 +20,7 @@ publishDir = 'build'
     weight = 1
     title = 'Lis Barreto'
   [languages.en.params]
-    tagline = 'Machine Learning Engineer'
+    tagline = 'AI & Machine Learning Engineer · AgentOps & MLOps'
     resume = 'files/Lis_Barreto_ML_Engineer_Resume.pdf'
 
   [languages.pt-br]
@@ -29,7 +29,7 @@ publishDir = 'build'
     weight = 2
     title = 'Lis Barreto'
   [languages.pt-br.params]
-    tagline = 'Engenheira de Machine Learning'
+    tagline = 'Engenheira de IA & Machine Learning · AgentOps & MLOps'
     resume = 'files/Lis_Barreto_ML_Engineer_Resume_PT_BR.pdf'
 
   [languages.en.menu]
@@ -41,6 +41,10 @@ publishDir = 'build'
       name = 'Talks & Workshops'
       pageRef = '/talks'
       weight = 20
+    [[languages.en.menu.main]]
+      name = 'Articles ↗'
+      url = 'https://dev.to/lis-r-barreto'
+      weight = 25
     [[languages.en.menu.main]]
       name = 'About'
       pageRef = '/about'
@@ -55,6 +59,10 @@ publishDir = 'build'
       name = 'Palestras e Workshops'
       pageRef = '/talks'
       weight = 20
+    [[languages.pt-br.menu.main]]
+      name = 'Artigos ↗'
+      url = 'https://dev.to/lis-r-barreto'
+      weight = 25
     [[languages.pt-br.menu.main]]
       name = 'Sobre'
       pageRef = '/about'

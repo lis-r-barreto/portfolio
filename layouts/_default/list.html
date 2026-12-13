@@ -7,14 +7,36 @@
 </section>
 
 <section class="listing">
-  <div class="container stack-list">
-    {{ range .Pages.ByDate.Reverse }}
-      <article class="list-card">
-        <h2 class="list-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-        {{ with .Date }}<p class="meta">{{ .Format "2006-01-02" }}</p>{{ end }}
-        {{ with .Summary }}<p>{{ . }}</p>{{ end }}
-        <p class="list-cta"><a href="{{ .RelPermalink }}">{{ i18n "readMore" }}</a></p>
-      </article>
+  <div class="container">
+    {{ if gt (len .Pages) 0 }}
+      <div class="index-ledger">
+        {{ range .Pages.ByDate.Reverse }}
+          {{ $href := .Params.external_url | default .RelPermalink }}
+          {{ $isExt := isset .Params "external_url" }}
+          <article class="index-row">
+            <div class="index-date">
+              {{ if not .Date.IsZero }}
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+              {{ else }}
+                <span>—</span>
+              {{ end }}
+            </div>
+            <div class="index-main">
+              <h2><a href="{{ $href }}"{{ if $isExt }} target="_blank" rel="noreferrer"{{ end }}>{{ .Title }}{{ if $isExt }} ↗{{ end }}</a></h2>
+              {{ with .Params.description }}
+                <p>{{ . }}</p>
+              {{ else }}
+                {{ with .Summary }}<p>{{ . }}</p>{{ end }}
+              {{ end }}
+            </div>
+            <div class="index-tags">
+              {{ with .Params.tags }}
+                {{ range first 4 . }}<span>#{{ . | urlize }}</span>{{ end }}
+              {{ end }}
+            </div>
+          </article>
+        {{ end }}
+      </div>
     {{ else }}
       <p class="empty-state">{{ i18n "noItemsYet" }}</p>
     {{ end }}

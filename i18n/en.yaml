@@ -3,43 +3,43 @@
 - id: avatarAlt
   translation: "Portrait of Lis Barreto"
 - id: downloadResume
-  translation: "Download My Resume"
+  translation: "Resume (PDF)"
 - id: viewProjects
-  translation: "View Projects"
+  translation: "Projects"
 - id: learnMore
-  translation: "Learn More About Me"
+  translation: "Background & Experience"
 - id: featureOneTitle
-  translation: "High-Impact Solutions"
+  translation: "AI Platforms & AgentOps"
 - id: featureOneDesc
-  translation: "Experience building solutions that turn data into business value using advanced Machine Learning and MLOps practices."
+  translation: "Production multi-agent workflows in LangGraph with Langfuse tracing, token telemetry, guardrails, and offline LLM evaluation suites that gate every release."
 - id: featureTwoTitle
-  translation: "Collaboration and Innovation"
+  translation: "MLOps & Feature Stores"
 - id: featureTwoDesc
-  translation: "Collaborative work across multidisciplinary teams, always focused on innovative solutions for complex challenges in data and technology."
+  translation: "Decoupled FTI pipelines, 600 TPS online fraud orchestration APIs, and Feature Store re-architecture that cut pipeline runtime from 1.5h to 5min."
 - id: featureThreeTitle
-  translation: "Continuous Learning"
+  translation: "High-Scale Data & FinOps"
 - id: featureThreeDesc
-  translation: "Committed to continuous learning and the latest technologies and practices to improve projects and accelerate outcomes."
+  translation: "AWS EMR and Spark pipelines processing 150M+ daily records at 60% lower cloud cost, alongside Data Mesh, Kubernetes, and Terraform foundations."
 - id: primaryNavLabel
   translation: "Primary navigation"
 - id: openGithub
   translation: "GitHub"
 - id: quickSnapshotTitle
-  translation: "Quick Snapshot"
+  translation: "Track Record"
 - id: quickSnapshotLine1
-  translation: "5+ years building ML solutions for production"
+  translation: "5+ years shipping AI & ML systems in banking (Itaú Unibanco, XP Inc.)"
 - id: quickSnapshotLine2
-  translation: "Strong focus on cost optimization and reliability"
+  translation: "600 TPS fraud APIs, 150M daily records, and 60% cloud FinOps savings"
 - id: quickSnapshotLine3
-  translation: "Experience across DataOps, MLOps, and DevOps"
+  translation: "LangGraph, Langfuse, LLM Evals, Feature Stores & FTI MLOps"
 - id: currentFocus
-  translation: "Current Focus"
+  translation: "Community"
 - id: focusLine
-  translation: "Scalable ML platforms with measurable business impact"
+  translation: "AWS User Group Leader · PyLadies Sergipe Co-founder"
 - id: featureSectionTitle
-  translation: "What I Bring"
+  translation: "Engineering Scope"
 - id: featureSectionSubtitle
-  translation: "Core capabilities applied in production ML and data platforms."
+  translation: "Production systems designed for reliability, observability, and cost control."
 - id: featuredWorkTitle
   translation: "Explore Projects and Talks"
 - id: featuredWorkSubtitle
@@ -64,3 +64,35 @@
   translation: "Dark mode"
 - id: languageSwitcherLabel
   translation: "Language switcher"
+- id: skipToContent
+  translation: "Skip to main content"
+- id: tableOfContents
+  translation: "On this page"
+- id: readingTime
+  translation: "min read"
+- id: backToProjects
+  translation: "Back to Projects"
+- id: backToSection
+  translation: "Back"
+- id: metricOneLabel
+  translation: "01 / Online ML"
+- id: metricOneValue
+  translation: "600 TPS"
+- id: metricOneDesc
+  translation: "fraud orchestration API"
+- id: metricTwoLabel
+  translation: "02 / FinOps Scale"
+- id: metricTwoValue
+  translation: "-60% cost"
+- id: metricTwoDesc
+  translation: "at 150M daily records (AWS EMR)"
+- id: metricThreeLabel
+  translation: "03 / Feature Store"
+- id: metricThreeValue
+  translation: "1.5h → 5min"
+- id: metricThreeDesc
+  translation: "pipeline runtime reduction"
+- id: articlesSectionTitle
+  translation: "Technical Writing"
+- id: viewAllArticles
+  translation: "All articles on Dev.to ↗"

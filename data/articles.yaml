@@ -1,0 +1,31 @@
+- date: "2026-11-28"
+  title_en: "DDIA #1: Trade-Offs in Data Systems Architecture"
+  title_pt: "DDIA #1: Trade-Offs em Arquitetura de Sistemas de Dados"
+  desc_en: "Architectural notes on reliability, scalability, and maintainability trade-offs in distributed data systems."
+  desc_pt: "Notas arquiteturais sobre confiabilidade, escalabilidade e manutenibilidade em sistemas distribuídos de dados."
+  url: "https://dev.to/lis-r-barreto/ddia-1-trade-offs-in-data-systems-architecture-2ij7"
+  tags: ["ddia", "architecture", "data-systems"]
+
+- date: "2025-06-09"
+  title_en: "Jovyans Just Wanna Have Fun: Jupyter, Optuna & MLflow in Containers"
+  title_pt: "Jovyans Just Wanna Have Fun: Jupyter Notebooks, Optuna e MLflow em Contêineres"
+  desc_en: "Reproducible experimentation environment combining Dockerized JupyterLab, Optuna hyperparameter tuning, and MLflow tracking."
+  desc_pt: "Ambiente reproduzível de experimentação combinando JupyterLab em Docker, tuning com Optuna e rastreamento no MLflow."
+  url: "https://dev.to/lis-r-barreto/jovyans-just-wanna-have-fun-trabalhando-com-jupyter-notebooks-optuna-e-mlflow-em-ambiente-p1c"
+  tags: ["mlops", "mlflow", "optuna", "docker"]
+
+- date: "2023-06-02"
+  title_en: "Best Practices in Data Encryption"
+  title_pt: "Boas Práticas em Criptografia de Dados"
+  desc_en: "Practical security patterns for protecting sensitive datasets in transit and at rest across data platforms."
+  desc_pt: "Padrões práticos de segurança para proteger dados sensíveis em trânsito e em repouso em plataformas de dados."
+  url: "https://dev.to/lis-r-barreto/boas-praticas-em-criptografia-de-dados-45p7"
+  tags: ["security", "cryptography", "data-engineering"]
+
+- date: "2022-02-18"
+  title_en: "Data Warehouse, Data Lake, and Data Lakehouse: Concepts & Differences"
+  title_pt: "Data Warehouse, Data Lake e Data Lakehouse: Conceitos e Diferenças"
+  desc_en: "Architectural comparison of analytical storage paradigms and when each fits production workloads."
+  desc_pt: "Comparação arquitetural entre paradigmas de armazenamento analítico e quando adotar cada um."
+  url: "https://dev.to/lis-r-barreto/artigo-data-warehouse-data-lake-e-data-lakehouse-conceitos-e-diferencas-2800"
+  tags: ["lakehouse", "data-warehouse", "data-lake"]

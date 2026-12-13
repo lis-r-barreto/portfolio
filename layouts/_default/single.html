@@ -1,10 +1,41 @@
 {{ define "main" }}
 <section class="single-wrap">
   <article class="container prose">
+    {{ with .Parent }}
+      {{ if not .IsHome }}
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="{{ .RelPermalink }}" class="back-link">&larr; {{ .Title }}</a>
+        </nav>
+      {{ end }}
+    {{ end }}
     <header>
       <h1>{{ .Title }}</h1>
-      {{ with .Date }}<p class="meta">{{ .Format "2006-01-02" }}</p>{{ end }}
+      {{ with .Params.description }}
+        <p class="article-lead">{{ . }}</p>
+      {{ end }}
+      <div class="meta-row">
+        {{ with .Date }}
+          <time class="meta" datetime="{{ .Format "2006-01-02" }}">{{ .Format "2006-01-02" }}</time>
+        {{ end }}
+        {{ if gt .ReadingTime 0 }}
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="meta">{{ .ReadingTime }} {{ i18n "readingTime" }}</span>
+        {{ end }}
+      </div>
+      {{ with .Params.tags }}
+        <ul class="tag-list" aria-label="Tags">
+          {{ range . }}
+            <li class="tag-pill">{{ . }}</li>
+          {{ end }}
+        </ul>
+      {{ end }}
     </header>
+    {{ if and (gt .WordCount 250) (strings.Contains .TableOfContents "<li>") }}
+      <details class="toc" open>
+        <summary>{{ i18n "tableOfContents" }}</summary>
+        {{ .TableOfContents }}
+      </details>
+    {{ end }}
     {{ .Content }}
   </article>
 </section>

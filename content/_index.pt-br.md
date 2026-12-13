@@ -1,7 +1,6 @@
 ---
 title: "Início"
-hero_eyebrow: "Aberta a oportunidades"
-about_title: "Sobre Mim"
-about_p1: "Sou Engenheira de Machine Learning com foco em construir produtos de dados escaláveis e sistemas de ML prontos para produção. Meu trabalho combina profundidade técnica com resultado de negócio mensurável."
-about_p2: "Nos últimos cinco anos, desenhei e otimizei pipelines em Python e Spark para casos financeiros, implementei bases de feature engineering e apoiei a orquestração de modelos online. Hoje, meu foco está em práticas de MLOps e DevOps que aumentam confiabilidade, reduzem custos e aceleram entregas."
+about_title: "Sobre"
+about_p1: "Arquiteto plataformas de IA, fluxos de AgentOps e sistemas de MLOps em produção para o setor bancário no Itaú Unibanco — unindo orquestração multi-agente em LangGraph, telemetria no Langfuse e gates automatizados de avaliação de LLMs com feature stores desacopladas e FinOps em nuvem."
+about_p2: "AWS User Group Leader, cofundadora do PyLadies Sergipe e reconhecida no '50 to Follow' em Data & BI."
 ---

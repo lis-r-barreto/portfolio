@@ -3,12 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f2" id="theme-color-meta">
   <script>
     (function () {
       try {
         var savedTheme = localStorage.getItem('theme');
         var preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', savedTheme || preferredTheme);
+        var theme = savedTheme || preferredTheme;
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('theme-color-meta');
+        if (meta) {
+          meta.setAttribute('content', theme === 'dark' ? '#120f15' : '#faf7f2');
+        }
       } catch (e) {
         document.documentElement.setAttribute('data-theme', 'light');
       }
@@ -16,7 +22,6 @@
   </script>
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}">
-  <meta name="theme-color" content="#6f3dd1">
   <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}">
   <meta property="og:description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}">
   <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
@@ -24,21 +29,25 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}">
   <meta name="twitter:description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}">
-  <link rel="icon" type="image/x-icon" href="{{ "img/favicon.ico" | relURL }}?v=20260404">
-  <link rel="shortcut icon" type="image/x-icon" href="{{ "img/favicon.ico" | relURL }}?v=20260404">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <link rel="icon" type="image/svg+xml" href="{{ "img/lb-mark.svg" | relURL }}?v=20261212f">
+  <link rel="shortcut icon" type="image/svg+xml" href="{{ "img/lb-mark.svg" | relURL }}?v=20261212f">
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">{{ i18n "skipToContent" }}</a>
   {{ partial "header.html" . }}
-  <main>
+  <main id="main-content" tabindex="-1">
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
   <script>
     (function () {
       var toggle = document.getElementById('theme-toggle');
-      var text = document.getElementById('theme-toggle-text');
-      if (!toggle || !text) {
+      var meta = document.getElementById('theme-color-meta');
+      if (!toggle) {
         return;
       }
 
@@ -46,12 +55,17 @@
         return document.documentElement.getAttribute('data-theme') || 'light';
       }
 
-      function applyToggleLabel(theme) {
-        var showLabel = theme === 'dark' ? toggle.dataset.themeLight : toggle.dataset.themeDark;
-        text.textContent = showLabel;
+      function applyThemeState(theme) {
+        var label = theme === 'dark' ? toggle.dataset.themeLight : toggle.dataset.themeDark;
+        toggle.setAttribute('aria-label', label);
+        toggle.setAttribute('title', label);
+        toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+        if (meta) {
+          meta.setAttribute('content', theme === 'dark' ? '#120f15' : '#faf7f2');
+        }
       }
 
-      applyToggleLabel(getCurrentTheme());
+      applyThemeState(getCurrentTheme());
 
       toggle.addEventListener('click', function () {
         var currentTheme = getCurrentTheme();
@@ -61,9 +75,50 @@
           localStorage.setItem('theme', nextTheme);
         } catch (e) {
         }
-        applyToggleLabel(nextTheme);
+        applyThemeState(nextTheme);
+        window.dispatchEvent(new CustomEvent('themechange', { detail: { theme: nextTheme } }));
       });
     })();
   </script>
+  {{ if .Store.Get "hasMermaid" }}
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+
+    var nodes = Array.from(document.querySelectorAll('pre.mermaid'));
+    nodes.forEach(function (el) {
+      el.dataset.source = el.textContent;
+    });
+
+    async function renderMermaid(theme) {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: theme === 'dark' ? 'dark' : 'neutral',
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true,
+          nodeSpacing: 36,
+          rankSpacing: 44,
+          padding: 14
+        },
+        themeVariables: {
+          fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, sans-serif',
+          fontSize: '14px'
+        }
+      });
+      for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        el.removeAttribute('data-processed');
+        el.textContent = el.dataset.source;
+      }
+      await mermaid.run({ nodes: nodes });
+    }
+
+    renderMermaid(document.documentElement.getAttribute('data-theme') || 'light');
+
+    window.addEventListener('themechange', function (e) {
+      renderMermaid(e.detail.theme);
+    });
+  </script>
+  {{ end }}
 </body>
 </html>
