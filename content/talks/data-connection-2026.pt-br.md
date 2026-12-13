@@ -1,11 +1,24 @@
 ---
-title: "Data Connection 2026: MLOps e LLMOps na Prática"
-description: "Palestra presencial na Universidade Presbiteriana Mackenzie (São Paulo), realizada por Mulheres em Dados e Téo Calvo, sobre operação de sistemas de MLOps e LLMOps em produção."
+title: "Data Connection 2026: Conectando MLOps e LLMOps na Prática"
+description: "Palestra presencial na Universidade Presbiteriana Mackenzie (São Paulo), realizada por Mulheres em Dados e Téo Calvo, sobre a transição de sistemas clássicos de ML para LLMOps agêntico em produção."
 date: 2026-08-01
 tags: ["MLOps", "LLMOps", "Conferência", "Mulheres em Dados"]
-external_url: "https://data-connection-evento.lovable.app/"
 ---
 
-Palestra presencial no **Data Connection 2026** (Universidade Presbiteriana Mackenzie, São Paulo), evento realizado por **Mulheres em Dados**, **Téo Calvo** e Mackenzie, abordando práticas de arquitetura e operação em MLOps e LLMOps.
+![Data Connection 2026 — Da engenharia de ML à IA generativa](/portfolio/img/talks/data-connection-2026-stage.jpg)
+*Apresentando "Da engenharia de ML à IA generativa: ML System (2015) vs. Agentic System (2026)" na Universidade Presbiteriana Mackenzie, São Paulo.*
+
+Palestra presencial **"O Ecossistema de IA: Conectando MLOps e LLMOps na Prática"** no **Data Connection 2026**, realizado por **Mulheres em Dados**, **Téo Calvo (Téo Me Why)** e **Universidade Presbiteriana Mackenzie**.
+
+A apresentação abordou a transição arquitetural de pipelines determinísticos de ML preditivo para sistemas agênticos de IA em produção — conectando confiabilidade de MLOps com avaliação, observabilidade e adaptação contínua em LLMOps — seguida de bate-papo no palco com Téo Calvo.
+
+![Bate-papo no palco com Téo Calvo no Data Connection 2026](/portfolio/img/talks/data-connection-2026-fireside.jpg)
+*Conversa no palco com Téo Calvo (Téo Me Why).*
+
+![Banner Oficial da Palestra — Data Connection 2026](/portfolio/img/talks/data-connection-2026-banner.jpg)
+
+![Com Téo Calvo no painel Mulheres em Dados](/portfolio/img/talks/data-connection-2026-community.jpg)
+
+## Referência
 
 - **Página Oficial do Evento:** [Data Connection 2026](https://data-connection-evento.lovable.app/)
