@@ -70,10 +70,11 @@
   {{ partial "schema.html" . }}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"></noscript>
   <link rel="icon" type="image/svg+xml" href="{{ "img/lb-mark.svg" | relURL }}?v=20261212f">
   <link rel="shortcut icon" type="image/svg+xml" href="{{ "img/lb-mark.svg" | relURL }}?v=20261212f">
-  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v=20261212">
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v=20261213">
 </head>
 <body>
   <a class="skip-link" href="#main-content">{{ i18n "skipToContent" }}</a>
