@@ -1021,6 +1021,29 @@ pre {
   margin-bottom: 1.5rem;
 }
 
+.prose figure.media-video {
+  margin: 1.5rem 0;
+}
+
+.prose figure.media-video video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: #0f172a;
+}
+
+.prose figure.media-video figcaption {
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-soft);
+  margin-top: 0.55rem;
+}
+
 .prose pre.mermaid {
   background: var(--surface);
   color: var(--text);
