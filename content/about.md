@@ -44,9 +44,10 @@ My path started in **Computational Physics** at the Federal University of Sergip
 - **Associate's Degree, Database Administration** — Estácio *(2021 – 2023)*
 - **Licentiate Degree, Physics** — Universidade Federal de Sergipe *(2014 – 2020)*
 
-## Community & Recognition
+## Community, Diversity & Recognition
 
-- **Co-founder, IA Delas (Itaú Unibanco)** — Internal Women in Data & AI community with **800+ members**, technical workshops, mentorship, and AWS AI certification tracks.
+- **Co-founder, IA Delas (Itaú Unibanco)** — Co-founded with **Laura Damacena**, an internal community of **800+ women in Data & AI** focused on inclusion and technical leadership: empowering women to take the stage, teach workshops, mentor peers, and pursue AWS AI certifications.
+- **Member, Seja — LGBTQIA+ Affinity Group (XP Inc.)** — Active participant in XP Inc.'s internal LGBTQIA+ diversity and inclusion group, supporting representation and inclusive workplace initiatives.
 - **AWS User Group SE Leader** — Organizing technical talks and cloud architecture discussions.
 - **Co-founder, PyLadies Sergipe** — Expanding technical mentorship and Python community access.
 - **Coordinator, Python Nordeste 2022** — Coordinated one of Brazil's largest regional Python conferences.

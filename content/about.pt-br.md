@@ -44,9 +44,10 @@ Minha trajetória começou na **Física Computacional** na Universidade Federal 
 - **Tecnólogo em Banco de Dados** — Estácio *(2021 – 2023)*
 - **Licenciatura em Física** — Universidade Federal de Sergipe *(2014 – 2020)*
 
-## Comunidade e Reconhecimentos
+## Comunidade, Diversidade e Reconhecimentos
 
-- **Cofundadora, IA Delas (Itaú Unibanco)** — Comunidade interna de Mulheres em Dados e IA com **800+ integrantes**, workshops práticos, mentoria e frente de certificação AWS AI.
+- **Cofundadora, IA Delas (Itaú Unibanco)** — Cofundada com **Laura Damacena**, comunidade interna de **800+ mulheres em Dados e IA** focada em inclusão e protagonismo técnico: incentivando mulheres a palestrarem, ministrarem workshops, mentorarem e conquistarem certificações AWS AI.
+- **Integrante, Seja — Grupo de Afinidade LGBTQIA+ (XP Inc.)** — Participação ativa no grupo interno de diversidade e inclusão LGBTQIA+ da XP Inc., fortalecendo ações de representatividade e ambiente inclusivo.
 - **Líder, AWS User Group SE** — Organização de encontros técnicos e discussões de arquitetura em nuvem.
 - **Cofundadora, PyLadies Sergipe** — Fomento à mentoria técnica e diversidade na comunidade Python.
 - **Coordenadora, Python Nordeste 2022** — Coordenação de uma das maiores conferências regionais de Python do Brasil.
