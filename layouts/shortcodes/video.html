@@ -1,0 +1,15 @@
+<figure class="media-video">
+  <video
+    controls
+    playsinline
+    preload="metadata"
+    {{- with .Get "poster" }} poster="{{ . }}"{{ end }}
+    {{- with .Get "aria" }} aria-label="{{ . }}"{{ end }}
+  >
+    <source src="{{ .Get "src" }}" type="video/mp4">
+    <p>{{ .Get "fallback" | default "Your browser does not support embedded MP4 videos." }} <a href="{{ .Get "src" }}">Download demo.mp4</a>.</p>
+  </video>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>
