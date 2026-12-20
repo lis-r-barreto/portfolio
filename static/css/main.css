@@ -1044,6 +1044,32 @@ pre {
   margin-top: 0.55rem;
 }
 
+.prose details.deep-dive {
+  margin: 1.75rem 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 0.85rem 1.15rem;
+}
+
+.prose details.deep-dive summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+  list-style: disclosure-closed;
+}
+
+.prose details.deep-dive[open] summary {
+  list-style: disclosure-open;
+  margin-bottom: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.prose details.deep-dive .deep-dive-body > :first-child {
+  margin-top: 0.25rem;
+}
+
 .prose pre.mermaid {
   background: var(--surface);
   color: var(--text);

@@ -1,0 +1,6 @@
+<details class="deep-dive">
+  <summary>{{ .Get "summary" | default "Technical deep dive" }}</summary>
+  <div class="deep-dive-body">
+    {{ .Inner | markdownify }}
+  </div>
+</details>
