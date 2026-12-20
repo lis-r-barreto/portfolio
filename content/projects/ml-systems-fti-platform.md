@@ -61,7 +61,7 @@ The trade-off is explicit: a modular monolith depends on enforced boundaries ins
 
 ### 1. Decoupling features from training
 
-Feature engineering runs as its own pipeline, scheduled by an Airflow DAG factory that generates one DAG per business domain: daily batch jobs for credit, fraud, and churn, and a 5-minute micro-batch for real-time fraud. Rolling aggregations are strictly causal (`t - 1`), so no feature can see information from the future. Every batch is validated with Pandera and fingerprinted with a SHA-256 schema hash before it reaches the store.
+Feature engineering runs as its own pipeline, scheduled by an Airflow DAG factory that generates one DAG per business domain: daily batch jobs for credit, fraud, and churn, and a 5-minute near real-time micro-batch that materializes fraud features into the online store. Rolling aggregations are strictly causal (`t - 1`), so no feature can see information from the future. Every batch is validated with Pandera and fingerprinted with a SHA-256 schema hash before it reaches the store.
 
 Training never computes features. It reads a point-in-time snapshot from Feast in read-only mode. The one transformation shared by both sides, the tabular preprocessor, lives in a single module and is fit only on the training split, then shipped alongside the ONNX model so inference applies exactly the same operations.
 
@@ -115,6 +115,7 @@ All three were configuration issues at the boundaries between services, exactly 
 
 ## Known Limits
 
+- **Near real-time ingestion vs. real-time serving.** Online inference serves predictions in ~10 ms from the Feast online store, but feature freshness is bounded by the 5-minute Airflow micro-batch (`*/5 * * * *`) rather than sub-second streaming (e.g., Kafka + Flink or on-demand transformations).
 - **Orchestration is partial.** Feature ingestion is scheduled in Airflow, but training and batch inference are still triggered through DVC and Compose rather than a single chained workflow.
 - **Monitoring observes but does not act.** Dashboards are in place, but automated alerts and drift-triggered retraining are not yet wired.
 - **Storage is local.** Parquet and SQLite stand in for a cloud warehouse and a production online store. Thanks to the feature store port, replacing them means swapping an adapter, not rewriting pipelines.

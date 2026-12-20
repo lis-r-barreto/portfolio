@@ -61,7 +61,7 @@ O trade-off é explícito: um monólito modular depende de fronteiras garantidas
 
 ### 1. Desacoplar features do treino
 
-A engenharia de features roda como um pipeline próprio, agendado por uma fábrica de DAGs no Airflow que gera uma DAG por domínio de negócio: jobs diários para crédito, fraude e churn, e um micro-batch a cada 5 minutos para fraude em tempo real. As agregações móveis são estritamente causais (`t - 1`), então nenhuma feature enxerga informação do futuro. Cada lote é validado com Pandera e recebe uma impressão digital SHA-256 do schema antes de chegar ao store.
+A engenharia de features roda como um pipeline próprio, agendado por uma fábrica de DAGs no Airflow que gera uma DAG por domínio de negócio: jobs diários para crédito, fraude e churn, e um micro-batch *near real-time* a cada 5 minutos que materializa as features de fraude na online store. As agregações móveis são estritamente causais (`t - 1`), então nenhuma feature enxerga informação do futuro. Cada lote é validado com Pandera e recebe uma impressão digital SHA-256 do schema antes de chegar ao store.
 
 O treino nunca calcula features. Ele lê um snapshot *point-in-time* do Feast em modo somente leitura. A única transformação compartilhada pelos dois lados, o pré-processador tabular, existe em um único módulo, é ajustada apenas no split de treino e é empacotada junto com o modelo ONNX, para que a inferência aplique exatamente as mesmas operações.
 
@@ -115,6 +115,7 @@ Os três eram problemas de configuração nas fronteiras entre serviços, justam
 
 ## Limitações Conhecidas
 
+- **Ingestão *near real-time* vs. serving em tempo real.** A API de inferência responde em ~10 ms lendo da online store do Feast, mas o *freshness* das features é limitado pelo micro-batch de 5 minutos no Airflow (`*/5 * * * *`), e não por streaming sub-segundo (como Kafka + Flink ou transformações *on-demand*).
 - **A orquestração é parcial.** A ingestão de features é agendada no Airflow, mas treino e inferência batch ainda são disparados via DVC e Compose, e não por um único fluxo encadeado.
 - **O monitoramento observa, mas não age.** Os dashboards existem, mas alertas automáticos e retreino disparado por drift ainda não estão conectados.
 - **O armazenamento é local.** Parquet e SQLite fazem o papel de um data warehouse em nuvem e de um store online de produção. Graças à porta do feature store, substituí-los significa trocar um adaptador, não reescrever pipelines.
